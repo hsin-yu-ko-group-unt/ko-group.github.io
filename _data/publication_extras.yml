@@ -17,7 +17,7 @@
   recent: 2
   image: 2026_arXiv_PE.webp
   image_alt: "Simulation snapshot of a long polyethylene chain, in red, surrounded by ethylene"
-  description: "Machine-learning force fields trained on short polyethylene oligomers at the hybrid DFT level remain accurate and stable for much longer chains. This gives access to the atomistic structure and dynamics of polyethylene under high-pressure polymerization conditions."
+  description: "In this collaboration with Thomas E. Gartner III and Bicha Azizova at Lehigh University, we show that machine-learning force fields trained on short polyethylene oligomers at the hybrid DFT level remain accurate and stable for much longer chains. This gives access to the atomistic structure and dynamics of polyethylene under high-pressure polymerization conditions."
 
 "10.1021/acs.chemmater.6c00311":
   recent: 3

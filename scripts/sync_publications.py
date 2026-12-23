@@ -31,6 +31,7 @@ MAX_LOST = 3  # refuse to drop more papers than this in one run
 AUTHOR_FIXES = {
     "RA DiStasio": "RA DiStasio Jr",
     "MFC Andrade": "MF Calegari Andrade",
+    "TE Gartner": "TE Gartner III",
 }
 JOURNAL_FIXES = {"Nat Catal": "Nat. Catal."}
 
