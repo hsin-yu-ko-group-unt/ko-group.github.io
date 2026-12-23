@@ -1,0 +1,26 @@
+<h3>Selected Earlier Work</h3>
+
+{% assign highlights = "" | split: "" %}
+{% for work in site.data.publications %}
+{% if site.data.publication_extras[work.doi].highlight %}
+{% assign highlights = highlights | push: work %}
+{% endif %}
+{% endfor %}
+
+{% for work in highlights %}
+{% assign extra = site.data.publication_extras[work.doi] %}
+{% cycle '<div class="row">', '' %}
+<div class="col-sm-6 clearfix">
+ <div class="well">
+  <pubtit>{{ work.title }}</pubtit>
+{% if extra.image %}  <img src="{{ site.baseurl }}/images/pubpic/{{ extra.image }}" alt="Graphic for {{ work.title | strip_html }}" class="img-responsive" width="33%" style="float: left" loading="lazy" />{% endif %}
+  {{ extra.description | markdownify }}
+  <p>{{ work.authors }}, <strong><a href="{{ work.url }}">{{ work.display }}</a></strong></p>
+  {{ extra.news | markdownify }}
+ </div>
+</div>
+{% assign odd = forloop.index | modulo: 2 %}
+{% if odd == 0 or forloop.last %}
+</div>
+{% endif %}
+{% endfor %}

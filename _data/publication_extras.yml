@@ -1,9 +1,40 @@
 # Hand-edited details for papers listed in _data/publications.json, keyed by lowercase DOI.
 # Every field is optional:
-#   highlight: true     show the paper on the Research page
+#   recent: 1           show under "Recent Work" on the home page, in this order (1-6)
+#   highlight: true     show under "Selected Earlier Work" on the home page
 #   image:              file in images/pubpic/
-#   description:        one-line summary
+#   image_alt:          what the image shows
+#   credit:             source of the image
+#   description:        short summary
 #   news:               awards or press coverage (Markdown)
+
+"10.48550/arxiv.2610.09388":
+  recent: 1
+  image: 2026_arXiv_pDXL.webp
+  image_alt: "Simulated polymer chain in green blocking the path between its reactive end and the last free monomer"
+  credit: "Y. Song et al., arXiv:2610.09388"
+  description: "We simulate the synthesis of poly(1,3-dioxolane), a chemically recyclable polymer, one monomer at a time using machine-learning force fields trained on hybrid DFT. The simulations predict the X-ray and neutron diffraction signals of the amorphous polymer, and show that a growing chain can sometimes block its own reactive end from the remaining monomers."
+
+"10.48550/arxiv.2608.21741":
+  recent: 2
+  image: 2026_arXiv_PE.webp
+  image_alt: "Simulation snapshots of polyethylene radicals in ethylene after 4, 32 and 256 chain-growth cycles"
+  credit: "B. K. Gunawardana et al., arXiv:2608.21741"
+  description: "Machine-learning force fields trained on short polyethylene oligomers at the hybrid DFT level remain accurate and stable for much longer chains. This gives access to the atomistic structure and dynamics of polyethylene under high-pressure polymerization conditions."
+
+"10.1021/acs.chemmater.6c00311":
+  recent: 3
+  image: 2026_ChemMater_COF_urea.webp
+  image_alt: "Nitrogen and carbon dioxide combining into urea between two layers of a covalent organic framework"
+  credit: "S. Maiti et al., Chem. Mater. 38, 5566 (2026)"
+  description: "Our collaborators made a covalent organic framework with iron and cobalt sites that produces urea from N<sub>2</sub> and CO<sub>2</sub>. DFT calculations show that cobalt promotes the conversion of CO<sub>2</sub> to CO, iron activates N<sub>2</sub>, and C–N coupling is easier between the layers than within one."
+
+"10.1038/s41929-026-01627-3":
+  recent: 4
+  image: 2026_NatCatal_Ru_TiO2.webp
+  image_alt: "Ruthenium particles forming on rutile titanium dioxide at high and low ruthenium coverage"
+  credit: "L. Chen et al., Nat. Catal. 9, 1242 (2026)"
+  description: "Ruthenium particles grown on rutile TiO<sub>2</sub> keep the same size and shape over a 16-fold change in density. In polyolefin hydrogenolysis, a long chain adsorbs on several particles at once, so denser particles shift the reaction towards methane."
 
 "10.1021/acs.jctc.2c00827":
   highlight: true
