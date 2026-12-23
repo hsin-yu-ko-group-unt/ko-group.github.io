@@ -38,3 +38,9 @@
 
 <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.3/jquery.min.js"></script>
 <script src="{{ site.baseurl }}/js/bootstrap.min.js"></script>
+<script>
+  // Do not advance the slides automatically for visitors who ask for less motion.
+  if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    $('.carousel').attr('data-interval', 'false').removeAttr('data-ride');
+  }
+</script>

@@ -3,6 +3,7 @@ title: "Ko Research Group - Home"
 layout: homelay
 extra_section: earlier-work.html
 description: "The Ko Research Group at the University of North Texas develops first-principles theory, algorithms and machine-learning models for condensed-phase chemistry."
+wide: true
 permalink: /
 ---
 
@@ -57,16 +58,18 @@ Our applications, often alongside experiments, include:
 
 ### Recent Work
 
+<div class="card-grid" markdown="0">
 {% for position in (1..6) %}
 {% for work in site.data.publications %}
 {% assign extra = site.data.publication_extras[work.doi] %}
 {% if extra.recent == position %}
 <div class="well paper-card">
 <pubtit>{{ work.title }}</pubtit>
-<a href="{{ work.url }}"><img src="{{ site.baseurl }}/images/pubpic/{{ extra.image }}" alt="{{ extra.image_alt | escape }}" class="img-responsive" width="33%" style="float: left" loading="lazy" /></a>
+<a href="{{ work.url }}"><img src="{{ site.baseurl }}/images/pubpic/{{ extra.image }}" alt="{{ extra.image_alt | escape }}" class="img-responsive" loading="lazy" /></a>
 <p>{{ extra.description }}</p>
 <p>{{ work.authors }}, <strong><a href="{{ work.url }}">{{ work.display }}</a></strong></p>
 </div>
 {% endif %}
 {% endfor %}
 {% endfor %}
+</div>

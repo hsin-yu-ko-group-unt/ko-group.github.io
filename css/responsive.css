@@ -1,0 +1,62 @@
+/* Adapts the site to the visitor's window size, text size and motion settings.
+   Loaded after main.css. Plain CSS because the Sass version used by GitHub
+   Pages cannot compile min() and clamp() with mixed units.
+   Sizes in rem follow the text size chosen in the browser. */
+
+/* Text size */
+html { font-size: 100%; scroll-padding-top: 5rem; }
+body { font-size: 1.125rem; font-size: clamp(1.125rem, 1rem + 0.45vw, 1.25rem); padding-top: 0; }
+h1, .h1 { font-size: 2.6em; }
+h2, .h2 { font-size: 2.15em; }
+h3, .h3 { font-size: 1.7em; }
+h4, .h4 { font-size: 1.25em; }
+h5, .h5 { font-size: 1em; }
+h6, .h6 { font-size: 0.85em; }
+.navbar-brand { font-size: 1.25em; }
+
+/* Menu: stays at the top but takes up space, so it never covers the page if it wraps */
+.navbar-fixed-top { position: -webkit-sticky; position: sticky; margin-bottom: 1rem; }
+@media (min-width: 768px) and (max-width: 61.99em) {
+  .navbar-nav > li > a { padding-left: 8px; padding-right: 8px; }
+}
+
+/* Page width: text pages stay readable, card pages use large windows */
+.container-fluid { max-width: 62rem; }
+.navbar > .container-fluid, .container-fluid.wide { max-width: 87.5rem; }
+#homeid > p, #homeid > ul { max-width: 44em; }
+
+/* Home: news beside the main column, or in a row below it */
+@media (min-width: 62em) {
+  #homeid { width: calc(100% - 22rem); }
+  #newsid { width: 22rem; }
+}
+@media (max-width: 61.99em) {
+  #homeid, #newsid { float: none; width: 100%; padding-left: 16px; padding-right: 16px; }
+  #newsid { clear: both; }
+  .news-items { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr)); gap: 0 1.5rem; }
+}
+.carousel { max-width: 40rem; max-width: min(40rem, 95vh); margin-left: auto; margin-right: auto; }
+
+/* Cards: as many columns as fit */
+.card-grid, .team-grid { display: grid; gap: 1.25rem; margin-bottom: 1.5rem; }
+.card-grid { grid-template-columns: repeat(auto-fill, minmax(min(100%, 25rem), 1fr)); }
+.team-grid { grid-template-columns: repeat(auto-fill, minmax(min(100%, 25rem), 1fr)); }
+.card-grid > .well { margin: 0; }
+.paper-card { overflow: hidden; overflow-wrap: break-word; }
+.paper-card img { float: left; width: 33%; }
+#homeid .paper-card img, #gridid .paper-card img { margin: 16px 22px 6px 0; border-radius: 10%; box-shadow: 2px 2px 5px #888888; }
+
+/* People */
+.member { display: flex; gap: 1.5rem; align-items: flex-start; margin-bottom: 1.25rem; }
+.pa-gallery-player-widget { margin-bottom: 1.5rem; }
+.team-grid .member { margin-bottom: 0; }
+.member-photo { flex: 0 0 9.5rem; max-width: 38%; }
+#gridid .member-photo img { width: 100%; margin: 0; }
+.member-info { flex: 1; min-width: 0; overflow-wrap: anywhere; }
+.member-info h3, .member-info h4 { margin-top: 0; }
+.member-info ul { padding-left: 1.2em; }
+
+/* Visitors who ask for less motion */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; scroll-behavior: auto !important; }
+}

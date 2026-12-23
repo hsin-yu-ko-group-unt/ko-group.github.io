@@ -2,6 +2,7 @@
 title: "Ko Research Group - Team"
 layout: gridlay
 description: "Members of the Ko Research Group in the Department of Chemistry, University of North Texas."
+wide: true
 permalink: /team/
 ---
 
@@ -37,6 +38,7 @@ permalink: /team/
 {% assign pi = site.data.pi.about | first %}
 {% include member.html person=pi link=pi_page %}
 
+<div class="team-grid" markdown="0">
 {% assign levels = "3,2,1" | split: "," %}
 {% for level in levels %}
 {% for member in site.data.team_members %}
@@ -46,5 +48,6 @@ permalink: /team/
 {% endif %}
 {% endfor %}
 {% endfor %}
+</div>
 
 - <a href="{{ site.baseurl }}/team/alumni"> KRG Alumni </a>
