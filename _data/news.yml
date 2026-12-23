@@ -1,77 +1,78 @@
 - date: 2026-03-19
+  headline: "Prof. De-en Jiang visits our group"
+  picture: 2026/03-19.prof-De-en_Jiang_visit/Prof_De-en-Jiang_visit-KRG-2026-03-19-web.webp
+
+- date: 2026-03-19
   headline: "Teresa Shah presenting KRG research at the UNT COS Graduate Visitation Weekend poster session"
-  web_picture: https://ko-research.org/images/newspic/2026/03-19.graduate-visitation-weekend/Teresa_Shah_presenting_at_UNT_COS_GVW_2026-03-19.webp
+  picture: 2026/03-19.graduate-visitation-weekend/Teresa_Shah_presenting_at_UNT_COS_GVW_2026-03-19-web.webp
 
 - date: 2026-02-14
-  headline: "Congratulations! Akshath win poster award at TAMS Fair (photo credit: Kriti)"
-  web_picture: https://ko-research.org/images/newspic/2026/02-14.tams-fair/34889.jpg  
+  headline: "Congratulations! Akshath wins a poster award at TAMS Fair (photo credit: Kriti)"
+  picture: 2026/02-14.tams-fair/34889-web.webp
 
 - date: 2026-02-14
   headline: "Akshath Shastri (mentor: Teresa Shah) presenting at TAMS Fair (photo credit: Kriti)"
-  web_picture: https://ko-research.org/images/newspic/2026/02-14.tams-fair/34838.jpg
+  picture: 2026/02-14.tams-fair/34838-web.webp
 
 - date: 2025-12-12
   headline: "Group Outing (Lunch at Shuck Me)"
-  web_picture: https://ko-research.org/images/newspic/2025/12-12-group-lunch-2_modified.jpg
+  picture: 2025/12-12-group-lunch-2_modified-web.webp
 
 - date: 2025-12-12
   headline: "Welcome aboard Juliana!"
-  web_picture:
 
 - date: 2025-11-30
   headline: "Welcome aboard Peyton!"
-  web_picture:
 
 - date: 2025-10-28
   headline: "Welcome aboard Anvi!"
-  web_picture:
 
 - date: 2025-10-15
   headline: "Welcome aboard Kriti!"
-  web_picture: https://ko-research.org/images/teampic/Kriti_Alam.webp
+  picture: ../teampic/Kriti_Alam.webp
 
 - date: 2025-08-15
   headline: "Welcome aboard Dr. Yizhi Song!"
-  web_picture: https://ko-research.org/images/teampic/Yizhi_Song.webp
+  picture: ../teampic/Yizhi_Song.webp
 
 - date: 2025-07-30
   headline: "Welcome aboard Priya!"
-  web_picture: https://ko-research.org/images/teampic/Priya_N_Limbu.webp
+  picture: ../teampic/Priya_N_Limbu.webp
 
 - date: 2025-06-04
   headline: "Our collaborator Dr. Robert A. DiStasio will visit us and give a seminar on June 6, 2025"
-  web_picture: https://ko-research.org/images/newspic/2025/Robert-DiStasio-Jr-Seminar-flyer-2025-06.png
+  picture: 2025/Robert-DiStasio-Jr-Seminar-flyer-2025-06-web.webp
 
 - date: 2025-03-07
-  headline: "Our collaborator Dr. Kangbo Li visiting and discuss manifold optimization"
-  web_picture: https://ko-research.org/images/newspic/2025/Kangbo-visit-2025-03-07.jpg
+  headline: "Our collaborator Dr. Kangbo Li visits to discuss manifold optimization"
+  picture: 2025/Kangbo-visit-2025-03-07-web.webp
 
 - date: 2025-02-27
   headline: "Bharatha's first oral presentation (TCCS 2025)"
-  web_picture: https://ko-research.org/images/newspic/2025/BKG_First_Talk_TCCS_2025.jpg
+  picture: 2025/BKG_First_Talk_TCCS_2025-web.webp
 
 - date: 2025-02-27
   headline: "Texas Computational Chemistry Symposium (TCCS) 2025"
-  web_picture: https://ko-research.org/images/newspic/2025/KRG_TCCS_2025.jpg
+  picture: 2025/KRG_TCCS_2025-web.webp
 
 - date: 2024-11-25
   headline: "Welcome aboard Deepa!"
-  web_picture: https://ko-research.org/images/teampic/Deepa_Ranabhat.webp
+  picture: ../teampic/Deepa_Ranabhat.webp
 
 - date: 2024-11-25
   headline: "Welcome aboard Teresa!"
-  web_picture: https://ko-research.org/images/teampic/Teresa_Shah.webp
+  picture: ../teampic/Teresa_Shah.webp
 
 - date: 2024-09-12
   headline: "Welcome aboard Srinjoy, Krish, and Akshath via the TAMS program!"
-  web_picture: https://ko-research.org/images/teampic/TAMS.webp
+  picture: ../teampic/TAMS.webp
 
 - date: 2024-08-22
   headline: "Student Office (226) Furnished"
   picture: 226.webp
 
 - date: 2024-04-09
-  headline: "Congratulations to Bharatha on receives UNT TGS Scholarship"
+  headline: "Congratulations to Bharatha on receiving the UNT TGS Scholarship"
   picture: ../teampic/Bharatha_K_Gunawardana.webp
 
 - date: 2024-03-12
@@ -79,7 +80,7 @@
   picture: ../teampic/Bharatha_K_Gunawardana.webp
 
 - date: 2023-11-11
-  headline: "Our group are working with Dell to add three NVIDIA HGX H100 nodes to boost our HPC/ML capabilities (image credit: NVidia)."
+  headline: "Our group is working with Dell to add three NVIDIA HGX H100 nodes to boost our HPC/ML capabilities (image credit: NVidia)."
   web_picture: https://www.nvidia.com/content/dam/en-zz/Solutions/gtcs22/data-center/h100/hopper-h100-grace-hopper-2c50-d.jpg
 
 - date: 2023-07-07

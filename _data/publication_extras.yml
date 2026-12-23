@@ -1,0 +1,63 @@
+# Hand-edited details for papers listed in _data/publications.json, keyed by lowercase DOI.
+# Every field is optional:
+#   highlight: true     show the paper on the Research page
+#   image:              file in images/pubpic/
+#   description:        one-line summary
+#   news:               awards or press coverage (Markdown)
+
+"10.1021/acs.jctc.2c00827":
+  highlight: true
+  image: 2023_JCTC_SeA_toc.webp
+  description: "Enabling routine use of accurate and reliable hybrid DFT calculations for large-scale condensed-phase systems containing > 1,000 atoms"
+
+"10.1021/acs.chemrev.1c00331":
+  highlight: true
+  image: 2022_ChemRev_CABES_cover.webp
+  description: "Extensive review of alkaline media and alkaline membrane-based energy solutions from the CABES EFRC at Cornell"
+
+"10.1039/d0sc05789d":
+  news: "<strong>2021 Chem. Sci. HOT Article</strong>"
+
+"10.1039/c9sc05116c":
+  highlight: true
+  image: 2020_ChemSci_TiO2_water_Cover.webp
+  description: "TiO<sub>2</sub>-surface-assisted Grotthuss proton transfer from machine-learning based first-principles molecular dynamics simulations"
+
+"10.1080/00268976.2019.1652366":
+  highlight: true
+  image: 2019_MolPhys_Isotope_toc_modified.webp
+  description: "Water structure upon isotope substitution: combining accurate vdW-inclusive hybrid DFT with machine learning"
+
+"10.1126/sciadv.aau3338":
+  highlight: true
+  image: 2019_SciAdv_MCSP_Fig1.webp
+  description: "Predicting packing structures of molecular crystals"
+
+"10.1039/c8nr06217j":
+  highlight: true
+  image: 2018_Nanoscale_BNNT_backcover.webp
+  description: "Modeling plasma synthesis of Boron Nitride nanotube from first-principles based molecular simulations"
+
+"10.1103/physrevmaterials.2.055603":
+  highlight: true
+  image: 2018_PRM_pyridine.webp
+  description: "Realistic molecular crystal structure prediction requires: (1) anharmonicity of potential energy surface, (2) intermolecular Pauli repulsion promoted by intramolecular nuclear quantum fluctuations, and (3) sophisticated DFT approximation (hybrid DFT+vdW)..."
+
+"10.1063/1.5023611":
+  news: "<strong>Editor's Pick</strong>"
+
+"10.1038/s41557-018-0010-2":
+  highlight: true
+  image: 2018_NatChem_Grotthuss_cartoon.webp
+  description: "\"Simulations solve 200-year-old ionic mystery of water\" --Chemistry World"
+  news: "Featured news:<br> 1. [Chen and Michaelides at Nature Chemistry](https://www.nature.com/articles/s41557-018-0024-9)<br> 2. [James Urquhart at Chemistry World](https://www.chemistryworld.com/news/simulations-solve-200-year-old-ionic-mystery-of-water-/3008777.article)"
+
+"10.1088/1361-648x/aa8f79":
+  highlight: true
+  image: 2017_JPCM_QE_logo.webp
+  description: "Algorithmic developments in Quantum ESPRESSO package"
+
+"10.1073/pnas.1712499114":
+  highlight: true
+  image: 2017_PNAS_SCAN_Water_figs.webp
+  description: "Strongly constrained meta-GGA DFT functional sheds new light on atomistic modeling of water"

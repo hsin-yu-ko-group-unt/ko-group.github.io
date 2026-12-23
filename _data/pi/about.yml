@@ -1,6 +1,9 @@
 - name: Hsin-Yu Ko
-  href: hsin-yu_ko
   photo: HsinyuKo.webp
   info: Assistant Professor
   email: hsin-yu.ko@unt.edu
-  phone:
+  education:
+    - Postdoc, Cornell University
+    - Postdoc, Princeton University
+    - Ph.D., Princeton University
+    - B.S., National Taiwan University

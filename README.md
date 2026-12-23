@@ -1,11 +1,35 @@
-# Allan Lab Website
+# Ko Research Group website
 
-This is the website of our academic research group at Leiden University.
+Source of <https://ko-research.org>, built with Jekyll and published by GitHub Pages from the `gh-pages` branch.
 
-This website is powered by Jekyll and some Bootstrap, Bootwatch. We tried to make it simple yet adaptable, so that it is easy for you to use it as a template. Plese feel free to copy and modify for your own purposes.  You don't have to link to us or mention us (but of course we appreciate it).
+## Preview
 
-Go to *aboutwebsite.md*  to learn how to copy and modidy this page for your purpose. 
+Run `bash preview.sh`, then open <http://localhost:4000>.
 
+## Add a publication
 
-Copyright Allan Lab. Code released under the MIT License.
+Add the paper to the public Zotero group [Ko-Research (public)](https://www.zotero.org/groups/5371872/ko-research_public). Every Monday, a GitHub Action reads the group and opens a pull request if anything changed; merge it to publish. To run it sooner, open **Actions > Sync publications from Zotero > Run workflow**, or run `python3 scripts/sync_publications.py` and commit the result.
 
+- **Data and code:** add lines like these to the paper's *Extra* field in Zotero. Do not add Zenodo records as separate items.
+
+  ```
+  Data: 10.5281/zenodo.1234567
+  Code: 10.5281/zenodo.7654321
+  ```
+
+- **Research highlights:** edit `_data/publication_extras.yml`. Images go in `images/pubpic/`.
+- `_data/publications.json` is generated, so do not edit it by hand.
+
+One-time setup: in the repository's **Settings > Actions > General**, turn on **Allow GitHub Actions to create and approve pull requests**. GitHub pauses scheduled workflows after 60 days without repository activity; re-enable them on the Actions tab.
+
+## Add a person
+
+Edit `_data/team_members.yml` and put a square photo in `images/teampic/`. Without a photo, a placeholder is shown.
+
+## Add news
+
+Add an entry at the top of `_data/news.yml`. Put the picture in `images/newspic/`, resized to about 1200 pixels (for example `cwebp -resize 1200 0 photo.jpg -o photo-web.webp`), and give its path relative to that folder.
+
+## Credits
+
+Based on the [Allan Lab website](https://github.com/mpa139/allanlab), released under the MIT License.

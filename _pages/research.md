@@ -1,53 +1,52 @@
 ---
 title: "Ko Research Group - Research"
-<!-- layout: textlay -->
 layout: gridlay
-excerpt: "Ko Research Group -- Research"
-sitemap: false
+description: "Research themes and highlighted papers of the Ko Research Group: condensed-phase chemistry, electronic-structure algorithms, and energy, materials and environment."
 permalink: /research/
 ---
 
-### Research Highlights
+### Research
 
-Based on quantum and statistical mechanics, we develop computational algorithms and software using high-performance computing and machine-learning techniques. Our applications cover many scopes of chemistry, e.g.:
+Based on quantum and statistical mechanics, we develop computational algorithms and software using high-performance computing and machine-learning techniques.
+
+#### Condensed-Phase Chemistry
+We study the structure, dynamics, and reactivity of liquids, interfaces, molecular crystals, and polymers from first principles. Examples include proton transfer in water and at oxide surfaces, the thermal properties of molecular crystals, and the atomistic structure of amorphous polymers.
+
+#### Theory and Algorithm Development
+We develop methods that bring accurate electronic-structure theory to large and complex systems, including hybrid density functional theory for systems with more than 1,000 atoms and contributions to the open-source Quantum ESPRESSO package. We also train machine-learning force fields on first-principles data to reach longer times and larger length scales.
+
+#### Energy, Materials, and Environment
+We apply these tools, often alongside experiments, to:
 
 - designing next-generation fuel cells
 - developing protocols to treat aqueous forever chemicals
 - understanding structures and reactive processes of polymers.
 
-{% assign number_printed = 0 %}
+### Research Highlights
+
+{% assign highlights = "" | split: "" %}
 {% for work in site.data.publications %}
-
-{% assign even_odd = number_printed | modulo: 2 %}
-{% if work.highlight == 1 %}
-
-{% if even_odd == 0 %}
-<div class="row">
-{% endif %}
-
-<div class="col-sm-6 clearfix">
- <div class="well">
-  <pubtit>{{ work.title }}</pubtit>
-  <img src="{{ site.url }}{{ site.baseurl }}/images/pubpic/{{ work.image }}" class="img-responsive" width="33%" style="float: left" />
-  <p>{{ work.description }}</p>
-  <p>{{ work.authors }}, <strong><a href="{{ work.link.url }}">{{ work.link.display }}.</a></strong></p>
-  <p class="text-danger"><strong> {{ work.news1 }}</strong></p>
-  <p> {{ work.news2 }}</p>
- </div>
-</div>
-
-{% assign number_printed = number_printed | plus: 1 %}
-
-{% if even_odd == 1 %}
-</div>
-{% endif %}
-
+{% if site.data.publication_extras[work.doi].highlight %}
+{% assign highlights = highlights | push: work %}
 {% endif %}
 {% endfor %}
 
-{% assign even_odd = number_printed | modulo: 2 %}
-{% if even_odd == 1 %}
+{% for work in highlights %}
+{% assign extra = site.data.publication_extras[work.doi] %}
+{% cycle '<div class="row">', '' %}
+<div class="col-sm-6 clearfix">
+ <div class="well">
+  <pubtit>{{ work.title }}</pubtit>
+{% if extra.image %}  <img src="{{ site.baseurl }}/images/pubpic/{{ extra.image }}" alt="Graphic for {{ work.title | strip_html }}" class="img-responsive" width="33%" style="float: left" loading="lazy" />{% endif %}
+  <p>{{ extra.description }}</p>
+  <p>{{ work.authors }}, <strong><a href="{{ work.url }}">{{ work.display }}</a></strong></p>
+  <p> {{ extra.news }}</p>
+ </div>
+</div>
+{% assign odd = forloop.index | modulo: 2 %}
+{% if odd == 0 or forloop.last %}
 </div>
 {% endif %}
+{% endfor %}
 
 <p> &nbsp; </p>

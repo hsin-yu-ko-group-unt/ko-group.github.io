@@ -7,11 +7,22 @@
 
 # Site settings
 title: Ko Research Group
-email: hsin-yu.ko@cornell.edu
 description: > # this means to ignore newlines until "baseurl:"
   Website of the Ko Research Group.
 baseurl: ""
-url: ""
+url: "https://ko-research.org"
+
+exclude:
+  - CNAME
+  - .bundle
+  - .vendor
+  - vendor
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - TODO
+  - preview.sh
+  - scripts
 
 include:
   - .htaccess

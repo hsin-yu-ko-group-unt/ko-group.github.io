@@ -1,7 +1,8 @@
 ---
 title: "Ko Research Group - Pictures"
 layout: piclay
-excerpt: "Ko Research Group -- Pictures"
+description: "Pictures of the Ko Research Group."
+sitemap: false
 permalink: /pictures/
 ---
 

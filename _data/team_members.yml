@@ -1,182 +1,88 @@
+# level: 3 postdoc, 2 graduate student, 1 undergraduate/TAMS student, -1 alumni
+# Leave out fields that do not apply. email is shown publicly; list it only for staff.
+
 - name: Bharatha K. Gunawardana
-  href: bharatha_k_gunawardana
   photo: Bharatha_K_Gunawardana.webp
   info: Graduate Student
-  email: bharathagunawardana@my.unt.edu
   level: 2
-  id: 1
-  number_educ: 1
-  education1: B.S., Rajarata University of Sri Lanka
-  education2:
-  education3:
-  education4:
-  bio: Bharatha Gunawardana is a Ph.D. student in Chemistry at UNT. Before joining UNT, he completed a Bachelor degree in Applied Sciences (Chemistry, Physics, and Computer Science) at the Rajarata University of Sri Lanka. At KRG, Bharatha's research focuses on utilizing first-principles electronic structure theory and machine-learning techniques to explore the mechanochemistry of polymers.
+  education:
+    - B.S., Rajarata University of Sri Lanka
+  bio: "Bharatha Gunawardana is a Ph.D. student in Chemistry at UNT. Before joining UNT, he completed a Bachelor's degree in Applied Sciences (Chemistry, Physics, and Computer Science) at the Rajarata University of Sri Lanka. At KRG, Bharatha's research focuses on utilizing first-principles electronic structure theory and machine-learning techniques to explore the mechanochemistry of polymers."
 
 - name: Teresa Shah
-  href: teresa_shah
   photo: Teresa_Shah.webp
   info: Graduate Student
-  email: teresashah@my.unt.edu
   level: 2
-  id: 2
-  number_educ: 2
-  education1: M.S., Tribhuvan University
-  education2: B.S., Tribhuvan University
-  education3:
-  education4:
-  bio:
+  education:
+    - M.S., Tribhuvan University
+    - B.S., Tribhuvan University
 
 - name: Deepa Ranabhat
-  href: deepa_ranabhat
   photo: Deepa_Ranabhat.webp
   info: Graduate Student
-  email: deeparanabhat@my.unt.edu
   level: 2
-  id: 3
-  number_educ: 2
-  education1: M.S., Tribhuvan University
-  education2: B.S., Tribhuvan University
-  education3:
-  education4:
-  bio:
+  education:
+    - M.S., Tribhuvan University
+    - B.S., Tribhuvan University
 
 - name: Priya N. Limbu
-  href: priya_n_limbu
   photo: Priya_N_Limbu.webp
   info: Graduate Student
-  email: priyalimbu@my.unt.edu
   level: 2
-  id: 4
-  number_educ: 2
-  education1: M.S., Tribhuvan University
-  education2: B.S., Tribhuvan University
-  education3:
-  education4:
-  bio:
+  education:
+    - M.S., Tribhuvan University
+    - B.S., Tribhuvan University
 
 - name: Kriti Alam
-  href: kriti__alam
   photo: Kriti_Alam.webp
   info: Graduate Student
-  email: kritialam@my.unt.edu
   level: 2
-  id: 5
-  number_educ: 2
-  education1: M.S., Indian Institute of Technology Jodhpur
-  education2: B.S., New Alipore College
-  education3:
-  education4:
-  bio:
+  education:
+    - M.S., Indian Institute of Technology Jodhpur
+    - B.S., New Alipore College
 
 - name: Dr. Yizhi Song
-  href: yizhi_song
   photo: Yizhi_Song.webp
   info: Postdoctoral Research Associate
-  email: Yizhi.Song@unt.edu
   level: 3
-  id: 1
-  number_educ: 3
-  education1: Posdoc, Temple University
-  education2: Ph.D., Peking University
-  education3: B.S.,  Beijing Normal University
-  education4:
-  bio: Dr. Yizhi Song is a postdoctoral researcher. Prior to joining our group. She was a postdoctoral researcher at Temple University, with a Ph.D. in condensed matter physics from Peking University. She is passionate about advancing foundational science that deepens our understanding of complex molecular systems. The full list of her publication can be found on her [Google Scholar Page](https://scholar.google.com/citations?user=663tOzAAAAAJ&hl=en).
-
+  email: Yizhi.Song@unt.edu
+  education:
+    - Postdoc, Temple University
+    - Ph.D., Peking University
+    - B.S., Beijing Normal University
+  bio: "Dr. Yizhi Song is a postdoctoral researcher. Prior to joining our group, she was a postdoctoral researcher at Temple University, with a Ph.D. in condensed matter physics from Peking University. She is passionate about advancing foundational science that deepens our understanding of complex molecular systems. The full list of her publications can be found on her [Google Scholar Page](https://scholar.google.com/citations?user=663tOzAAAAAJ&hl=en)."
 
 - name: Idil Tasyumruk
-  href:
   photo: Idil_Tasyumruk.webp
   info: Undergraduate Student (Biochemistry)
-  email: IdilTasyumruk@my.unt.edu
   level: 1
-  id: 1
-  number_educ: 0
-  education1: 
-  education2:
-  education3:
-  education4:
-  bio:
 
 - name: Peyton Calvert
-  href:
-  photo: Peyton_Calvert.webp
   info: Undergraduate Student (Biochemistry)
-  email: PeytonCalvert@my.unt.edu
   level: 1
-  id: 2
-  number_educ: 0
-  education1: 
-  education2:
-  education3:
-  education4:
-  bio: Joined 2025-11-30
+  bio: "Joined 2025-11-30"
 
 - name: Juliana Trejo
-  href:
-  photo: Juliana_Trejo.webp
   info: Undergraduate Student (Chemistry)
-  email: JulianaTrejo@my.unt.edu
   level: 1
-  id: 3
-  number_educ: 0
-  education1: 
-  education2:
-  education3:
-  education4:
-  bio: Joined 2025-12-12
+  bio: "Joined 2025-12-12"
 
 - name: Srinjoy Ghose
-  href:
   photo: TAMS.webp
   info: TAMS Student
-  email: srinjoyghose@my.unt.edu
   level: -1
-  id: 1001
-  number_educ: 0
-  education1:
-  education2:
-  education3:
-  education4:
-  bio:
 
 - name: Krish Kohir
-  href:
   photo: TAMS.webp
   info: TAMS Student
-  email: krishkohir@my.unt.edu
   level: -1
-  id: 1002
-  number_educ: 0
-  education1:
-  education2:
-  education3:
-  education4:
-  bio:
 
 - name: Akshath Shastri
-  href:
   photo: TAMS.webp
   info: TAMS Student
-  email: akshathshastri@my.unt.edu
   level: 1
-  id: 1003
-  number_educ: 0
-  education1:
-  education2:
-  education3:
-  education4:
-  bio:
 
 - name: Anvitha Pasam
-  href:
   photo: TAMS.webp
   info: TAMS Student
-  email: AnvithaPasam@my.unt.edu
   level: 1
-  id: 1004
-  number_educ: 0
-  education1:
-  education2:
-  education3:
-  education4:
-  bio:

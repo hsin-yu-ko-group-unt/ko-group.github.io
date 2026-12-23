@@ -1,8 +1,7 @@
 ---
-title: "News"
+title: "Ko Research Group - News Archive"
 layout: textlay
-excerpt: "Ko Research Lab at Leiden University."
-sitemap: false
+description: "News from the Ko Research Group at the University of North Texas."
 permalink: /newsarchive.html
 ---
 
@@ -13,10 +12,10 @@ permalink: /newsarchive.html
 {{ article.headline | markdownify}}
 <center>
 {% if article.picture != nil  %}
-    <img src="{{ site.url }}{{ site.baseurl }}/images/newspic/{{ article.picture }}" alt="News Picture" width="50%"/>
+    <img src="{{ site.baseurl }}/images/newspic/{{ article.picture }}" alt="{{ article.headline | markdownify | strip_html | strip | escape }}" loading="lazy" width="50%"/>
 {% endif %}
 {% if article.web_picture != nil  %}
-    <img src="{{ article.web_picture }}" alt="News Picture (from Web)" width="50%"/>
+    <img src="{{ article.web_picture }}" alt="{{ article.headline | markdownify | strip_html | strip | escape }}" loading="lazy" width="50%"/>
 {% endif %}
 </center>
 <br>

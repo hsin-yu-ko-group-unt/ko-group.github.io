@@ -1,8 +1,7 @@
 ---
 title: "Ko Research Group - Home"
 layout: homelay
-excerpt: "Ko Research Group"
-sitemap: false
+description: "The Ko Research Group at the University of North Texas develops first-principles theory, algorithms and machine-learning models for condensed-phase chemistry."
 permalink: /
 ---
 
@@ -23,13 +22,13 @@ Our group also aims to provide **Digital Twins** to augment experiments via mach
     <!-- TODO: theme, development, application -->
     <div class="carousel-inner" markdown="0">
         <div class="item active">
-            <img src="{{ site.url }}{{ site.baseurl }}/images/slider/slide1.webp" alt="Slide 1" />
+            <img src="{{ site.baseurl }}/images/slider/slide1.webp" alt="Condensed-Phase Chemistry: water structure, molecular crystal structures and proton transfer in water" />
         </div>
         <div class="item">
-            <img src="{{ site.url }}{{ site.baseurl }}/images/slider/slide2.webp" alt="Slide 2" />
+            <img src="{{ site.baseurl }}/images/slider/slide2.webp" alt="Theory and Algorithm Development: Quantum ESPRESSO, deep potential molecular dynamics and high-throughput hybrid DFT with SeA" />
         </div>
         <div class="item">
-            <img src="{{ site.url }}{{ site.baseurl }}/images/slider/slide3.webp" alt="Slide 3" />
+            <img src="{{ site.baseurl }}/images/slider/slide3.webp" alt="Energy, Materials, and Environment: journal covers from Nanoscale, Chemical Science and Chemical Reviews" />
         </div>
     </div>
   <a class="left carousel-control" href="#carousel" role="button" data-slide="prev">

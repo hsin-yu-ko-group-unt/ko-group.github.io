@@ -1,7 +1,7 @@
 ---
 title: "Ko Research Group - KRG Resources"
 layout: textlay
-excerpt: "Resources"
+description: "Shared resources for members of the Ko Research Group."
 sitemap: false
 permalink: /krg-resources
 ---
@@ -12,7 +12,7 @@ permalink: /krg-resources
 
     <center>
     <a href="https://docs.ko-research.org/">
-      <img src="{{ site.url }}{{ site.baseurl }}/images/docpic/krg-wiki.webp" width="50%">
+      <img src="{{ site.baseurl }}/images/docpic/krg-wiki.webp" alt="KRG documentation site" width="50%">
     </a>
     </center>
 

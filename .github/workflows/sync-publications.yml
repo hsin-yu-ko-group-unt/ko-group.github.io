@@ -1,0 +1,44 @@
+name: Sync publications from Zotero
+
+on:
+  schedule:
+    - cron: "17 13 * * 1" # Mondays
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency: sync-publications
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - name: Read Zotero
+        run: |
+          python3 scripts/sync_publications.py --report "$RUNNER_TEMP/report.md"
+          cat "$RUNNER_TEMP/report.md" >> "$GITHUB_STEP_SUMMARY"
+      - name: Open or update the pull request
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BASE: ${{ github.ref_name }}
+        run: |
+          if git diff --quiet -- _data/publications.json; then
+            echo "Nothing changed."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch -C zotero-sync
+          git add _data/publications.json
+          git commit -m "Update publications from Zotero"
+          git push --force origin zotero-sync
+          if [ -n "$(gh pr list --head zotero-sync --state open --json number --jq '.[].number')" ]; then
+            gh pr edit zotero-sync --body-file "$RUNNER_TEMP/report.md"
+          else
+            gh pr create --base "$BASE" --head zotero-sync \
+              --title "Update publications from Zotero" --body-file "$RUNNER_TEMP/report.md"
+          fi

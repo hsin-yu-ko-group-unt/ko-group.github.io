@@ -1,0 +1,24 @@
+{% comment %}
+  One person's photo and details.
+  person: an entry from team_members.yml or pi/about.yml
+  link:   profile page (optional)
+  heading: false hides the name, for profile pages that already show it
+{% endcomment %}
+{% assign person = include.person %}
+<div class="row">
+<div class="col-sm-3 clearfix">
+<center>
+  <img src="{{ site.baseurl }}/images/teampic/{{ person.photo | default: 'placeholder.svg' }}" alt="{% if person.photo %}Photo of {{ person.name }}{% endif %}" class="img-responsive" width="90%" loading="lazy"/>
+</center>
+{% if person.email %}  &#128231; <a href="mailto:{{ person.email }}">{{ person.email }}</a><br>{% endif %}
+</div>
+<div class="col-sm-5 clearfix">
+{% unless include.heading == false %}<h3>{% if include.link %}<a href="{{ include.link }}">{{ person.name }}</a>{% else %}{{ person.name }}{% endif %}</h3>{% endunless %}
+  <h4>{{ person.info }}</h4>
+{% if person.education %}
+  <ul style="overflow: hidden">
+  {% for degree in person.education %}<li>{{ degree }}</li>
+  {% endfor %}</ul>
+{% endif %}
+</div>
+</div>

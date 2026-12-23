@@ -1,8 +1,7 @@
 ---
-title: "Alumni"
+title: "Ko Research Group - Alumni"
 layout: gridlay
-excerpt: "Alumni"
-sitemap: false
+description: "Former members of the Ko Research Group."
 permalink: /team/alumni
 ---
 

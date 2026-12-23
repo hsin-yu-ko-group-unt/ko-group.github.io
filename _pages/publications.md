@@ -1,8 +1,7 @@
 ---
 title: "Ko Research Group - Publications"
 layout: gridlay
-excerpt: "Ko Research Group -- Publications."
-sitemap: false
+description: "Publications of the Ko Research Group in theoretical and computational condensed-phase chemistry."
 permalink: /publications/
 ---
 
@@ -14,19 +13,16 @@ permalink: /publications/
 </div>
 
 <div class="col-sm-8">
-<img src="{{ site.url }}{{ site.baseurl }}/images/themepic/publications_banner/publications_banner.webp" alt="Publication Theme" width="100%" align="right"/>
+<img src="{{ site.baseurl }}/images/themepic/publications_banner/publications_banner.webp" alt="" width="100%" align="right"/>
 </div>
 </div>
 
-
-
-<!-- TODO: add data/codes/containers -->
-
-<!-- <ol reversed> -->
+{% assign years = site.data.publications | group_by: "year" %}
+{% for year in years %}
+<h4>{{ year.name }}</h4>
 <ul>
-{% for work in site.data.publications %}
-  <li> {{ work.authors }}, <em>"{{ work.title }},"</em> <strong><a href="{{ work.link.url }}">{{ work.link.display }}.</a></strong> </li>
+{% for work in year.items %}
+  <li> {{ work.authors }}, <em>"{{ work.title }},"</em> <strong><a href="{{ work.url }}">{{ work.display }}</a></strong>{% for resource in work.resources %} [<a href="{{ resource.url }}">{{ resource.label }}</a>]{% endfor %} </li>
 {% endfor %}
 </ul>
-<!-- </ol> -->
-
+{% endfor %}
