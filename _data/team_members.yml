@@ -1,4 +1,5 @@
 # level: 3 postdoc, 2 graduate student, 1 undergraduate/TAMS student, -1 alumni
+# years: shown on the alumni page.
 # Leave out fields that do not apply. email is shown publicly; list it only for staff.
 
 - name: Bharatha K. Gunawardana
@@ -52,37 +53,63 @@
     - B.S., Beijing Normal University
   bio: "Dr. Yizhi Song is a postdoctoral researcher. Prior to joining our group, she was a postdoctoral researcher at Temple University, with a Ph.D. in condensed matter physics from Peking University. She is passionate about advancing foundational science that deepens our understanding of complex molecular systems. The full list of her publications can be found on her [Google Scholar Page](https://scholar.google.com/citations?user=663tOzAAAAAJ&hl=en)."
 
-- name: Idil Tasyumruk
-  photo: Idil_Tasyumruk.webp
-  info: Undergraduate Student
-  level: -1
-
-- name: Peyton Calvert
-  info: Undergraduate Student
-  level: -1
-  bio: "Joined 2025-11-30"
-
 - name: Juliana Trejo
   info: Undergraduate Student
   level: 1
-  bio: "Joined 2025-12-12"
 
-- name: Srinjoy Ghose
-  photo: TAMS.webp
-  info: TAMS Student
-  level: -1
+- name: Zoe Lindsey
+  info: Undergraduate Student
+  level: 1
 
-- name: Krish Kohir
-  photo: TAMS.webp
-  info: TAMS Student
-  level: -1
+- name: Connor Stear
+  info: Undergraduate Student
+  level: 1
 
-- name: Akshath Shastri
-  photo: TAMS.webp
-  info: TAMS Student
-  level: -1
+- name: Owen Rodriguez Mercado
+  info: Undergraduate Student
+  level: 1
+
+- name: Kuo Tai Chiu
+  info: Undergraduate Student
+  level: 1
 
 - name: Anvitha Pasam
   photo: TAMS.webp
   info: TAMS Student
   level: 1
+
+# Alumni
+
+- name: Stacie Moreno
+  info: NSF REU Student
+  level: -1
+  years: "2026"
+
+- name: Peyton Calvert
+  info: Undergraduate Student
+  level: -1
+  years: 2025–2026
+
+- name: Idil Tasyumruk
+  photo: Idil_Tasyumruk.webp
+  info: Undergraduate Student
+  level: -1
+  years: 2025–2026
+
+- name: Akshath Shastri
+  photo: TAMS.webp
+  info: TAMS Student
+  level: -1
+  years: 2024–2026
+
+- name: Krish Kohir
+  photo: TAMS.webp
+  info: TAMS Student
+  level: -1
+  years: 2024–2025
+
+- name: Srinjoy Ghose
+  photo: TAMS.webp
+  info: TAMS Student
+  level: -1
+  years: 2024–2025

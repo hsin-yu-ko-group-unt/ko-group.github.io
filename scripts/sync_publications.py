@@ -82,7 +82,7 @@ def format_title(title):
 
 def name_key(first, last):
     """First given name and surname, so that people who share initials are not confused."""
-    given = re.split(r"[\s.]+", first.strip())[0]
+    given = re.split(r"[\s.\-\u2010-\u2015]+", first.strip())[0]
     return given.lower(), last.strip().lower()
 
 
@@ -90,8 +90,9 @@ def load_members():
     """Everyone in team_members.yml, alumni included."""
     members = set()
     for name in re.findall(r"^- name:\s*(.+?)\s*$", TEAM.read_text("utf-8"), re.M):
-        first, _, last = re.sub(r"^(Dr|Prof)\.\s+", "", name.strip("\"'")).rpartition(" ")
-        members.add(name_key(first, last))
+        words = re.sub(r"^(Dr|Prof)\.\s+", "", name.strip("\"'")).split()
+        # The surname may be more than one word, as in "Rodriguez Mercado".
+        members.update(name_key(words[0], " ".join(words[i:])) for i in range(1, len(words)))
     return members
 
 

@@ -50,4 +50,5 @@ permalink: /team/
 {% endfor %}
 </div>
 
-- <a href="{{ site.baseurl }}/team/alumni"> KRG Alumni </a>
+{% assign alumni = site.data.team_members | where: "level", -1 | map: "name" | join: ", " %}
+<a href="{{ site.baseurl }}/team/alumni">KRG Alumni</a>: {{ alumni }}
