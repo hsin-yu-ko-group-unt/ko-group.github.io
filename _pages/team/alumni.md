@@ -9,6 +9,6 @@ permalink: /team/alumni
 
 {% for member in site.data.team_members %}
   {% if member.level == -1 %}
-- {{ member.name }}, {{ member.info }}{% if member.years %}, {{ member.years }}{% endif %}
+- {{ member.name }}, {{ member.info }}{% if member.years %} ({{ member.years }}){% endif %}
  {% endif %}
 {% endfor %}

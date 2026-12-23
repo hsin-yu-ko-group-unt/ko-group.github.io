@@ -50,5 +50,7 @@ permalink: /team/
 {% endfor %}
 </div>
 
-{% assign alumni = site.data.team_members | where: "level", -1 | map: "name" | join: ", " %}
-<a href="{{ site.baseurl }}/team/alumni">KRG Alumni</a>: {{ alumni }}
+<h3><a href="{{ site.baseurl }}/team/alumni">KRG Alumni</a></h3>
+<ul class="alumni-list">
+{% for member in site.data.team_members %}{% if member.level == -1 %}<li>{{ member.name }}{% if member.years %} ({{ member.years }}){% endif %}</li>
+{% endif %}{% endfor %}</ul>

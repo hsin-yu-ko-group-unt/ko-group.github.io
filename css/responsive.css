@@ -59,6 +59,8 @@ h6, .h6 { font-size: 0.85em; }
 .member-info h3, .member-info h4 { margin-top: 0; }
 .member-info ul { padding-left: 1.2em; }
 
+.alumni-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 18rem), 1fr)); gap: 0.25rem 2rem; padding-left: 1.2em; margin-bottom: 1.5rem; }
+
 /* Visitors who ask for less motion */
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; scroll-behavior: auto !important; }
