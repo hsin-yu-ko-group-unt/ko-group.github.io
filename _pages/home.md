@@ -61,10 +61,9 @@ Our applications, often alongside experiments, include:
 {% for work in site.data.publications %}
 {% assign extra = site.data.publication_extras[work.doi] %}
 {% if extra.recent == position %}
-<div class="well recent-work">
-<h4>{{ work.title }}</h4>
-<a href="{{ work.url }}"><img src="{{ site.baseurl }}/images/pubpic/{{ extra.image }}" alt="{{ extra.image_alt | escape }}" loading="lazy" /></a>
-<p class="credit">Figure: {{ extra.credit }}</p>
+<div class="well paper-card">
+<pubtit>{{ work.title }}</pubtit>
+<a href="{{ work.url }}"><img src="{{ site.baseurl }}/images/pubpic/{{ extra.image }}" alt="{{ extra.image_alt | escape }}" class="img-responsive" width="33%" style="float: left" loading="lazy" /></a>
 <p>{{ extra.description }}</p>
 <p>{{ work.authors }}, <strong><a href="{{ work.url }}">{{ work.display }}</a></strong></p>
 </div>
