@@ -1,0 +1,9 @@
+{%- comment -%} Name (type, years). The type comes from the person's info line. {%- endcomment -%}
+{%- assign info = include.person.info -%}
+{%- if info contains "Postdoc" -%}{%- assign type = "Postdoc" -%}
+{%- elsif info contains "REU" -%}{%- assign type = "REU" -%}
+{%- elsif info contains "TAMS" -%}{%- assign type = "TAMS" -%}
+{%- elsif info contains "Undergraduate" -%}{%- assign type = "Undergrad" -%}
+{%- elsif info contains "Graduate" -%}{%- assign type = "Graduate" -%}
+{%- else -%}{%- assign type = info -%}{%- endif -%}
+{{ include.person.name }} ({{ type }}{% if include.person.years %}, {{ include.person.years }}{% endif %})
