@@ -51,7 +51,12 @@ h6, .h6 { font-size: 0.85em; }
 
 /* People */
 .member { display: flex; gap: 1.5rem; align-items: flex-start; margin-bottom: 1.25rem; }
-.pa-gallery-player-widget { margin-bottom: 1.5rem; }
+/* PI card with the photo gallery beside it, lined up with the columns of .team-grid */
+.team-top { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1.25rem; margin-bottom: 1.5rem; }
+.team-top .member { margin-bottom: 0; }
+.team-gallery { min-width: 0; }
+@media (min-width: 62em) { .team-top { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 80em) { .team-top { grid-template-columns: repeat(3, minmax(0, 1fr)); } .team-gallery { grid-column: span 2; } }
 .team-grid .member { margin-bottom: 0; }
 .member-photo { flex: 0 0 9.5rem; max-width: 38%; }
 #gridid .member-photo img { width: 100%; margin: 0; }
