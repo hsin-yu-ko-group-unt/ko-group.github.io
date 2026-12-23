@@ -11,7 +11,7 @@
   recent: 1
   image: 2026_arXiv_pDXL.webp
   image_alt: "Simulated polymer chain in green blocking the path between its reactive end and the last free monomer"
-  description: "We simulate the synthesis of poly(1,3-dioxolane), a chemically recyclable polymer, one monomer at a time using machine-learning force fields trained on hybrid DFT. The simulations predict the X-ray and neutron diffraction signals of the amorphous polymer, and show that a growing chain can sometimes block its own reactive end from the remaining monomers."
+  description: "Using an AI-accelerated bottom-up polymer structure prediction strategy, our group predicts how the condensed-phase structure and the X-ray and neutron scattering signals of poly(1,3-dioxolane) (pDXL) evolve during polymerization."
 
 "10.48550/arxiv.2608.21741":
   recent: 2
@@ -23,13 +23,13 @@
   recent: 3
   image: 2026_ChemMater_COF_urea.webp
   image_alt: "Nitrogen and carbon dioxide combining into urea between two layers of a covalent organic framework"
-  description: "Our collaborators made a covalent organic framework with iron and cobalt sites that produces urea from N<sub>2</sub> and CO<sub>2</sub>. DFT calculations show that cobalt promotes the conversion of CO<sub>2</sub> to CO, iron activates N<sub>2</sub>, and C–N coupling is easier between the layers than within one."
+  description: "In this collaboration with the experimental groups of Shengqian Ma and Francis D’Souza at UNT, iron and cobalt sites were precisely built into a two-dimensional covalent organic framework, creating a catalyst that makes urea directly from N<sub>2</sub> and CO<sub>2</sub> under mild conditions. Our DFT calculations complement the experiments by explaining how the two metals work together: cobalt converts CO<sub>2</sub> to CO, iron activates N<sub>2</sub>, and the space between layers eases C–N coupling."
 
 "10.1038/s41929-026-01627-3":
   recent: 4
   image: 2026_NatCatal_Ru_TiO2.webp
   image_alt: "Ruthenium particles of equal size on titanium dioxide at high and low density"
-  description: "Ruthenium particles grown on rutile TiO<sub>2</sub> keep the same size and shape over a 16-fold change in density. In polyolefin hydrogenolysis, a long chain adsorbs on several particles at once, so denser particles shift the reaction towards methane."
+  description: "Led by Linxiao Chen at UNT and János Szanyi at Pacific Northwest National Laboratory, this work introduces a synthesis strategy that keeps ruthenium particles the same size and shape while their density changes 16-fold. This allowed the team to isolate the effect of particle density in polyolefin hydrogenolysis: long polymer chains adsorb on several particles at once, which changes the selectivity and mechanism. DFT calculations support the experiments by explaining the stability of the lattice-matched oxide interface behind the synthesis."
 
 "10.1021/acs.jctc.2c00827":
   highlight: true
