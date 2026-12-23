@@ -2,7 +2,7 @@
   {
     "doi": "10.1038/s41929-026-01627-3",
     "title": "Ru/rutile-TiO<sub>2</sub> catalysts with coverage-independent particle size and shape enable isolation of particle density effects in polyolefin hydrogenolysis",
-    "authors": "L Chen, L Kovarik, AR Vannante Valappil, JB Moreira, T Shah, MJ Moegling, KJ Seeber, Q Ma, JE Perez-Aguilar, J Hong, AS Hoffman, <strong>HY Ko</strong>, SR Bare, J Szanyi",
+    "authors": "L Chen, L Kovarik, AR Vannante Valappil, JB Moreira, <span class=\"group-member\">T Shah</span>, MJ Moegling, KJ Seeber, Q Ma, JE Perez-Aguilar, J Hong, AS Hoffman, <strong>HY Ko</strong>, SR Bare, J Szanyi",
     "year": "2026",
     "date": "2026-11",
     "url": "https://doi.org/10.1038/s41929-026-01627-3",
@@ -12,7 +12,7 @@
   {
     "doi": "10.48550/arxiv.2610.09388",
     "title": "Bottom-Up Prediction of Amorphous Poly(1,3-dioxolane) Microstructures using Ab Initio Reactive Machine-Learning Force Fields",
-    "authors": "Y Song, BK Gunawardana, K Alam, T Shah, D Ranabhat, <strong>HY Ko</strong>",
+    "authors": "<span class=\"group-member\">Y Song</span>, <span class=\"group-member\">BK Gunawardana</span>, <span class=\"group-member\">K Alam</span>, <span class=\"group-member\">T Shah</span>, <span class=\"group-member\">D Ranabhat</span>, <strong>HY Ko</strong>",
     "year": "2026",
     "date": "2026-10",
     "url": "https://doi.org/10.48550/arXiv.2610.09388",
@@ -22,7 +22,7 @@
   {
     "doi": "10.48550/arxiv.2608.21741",
     "title": "First-Principles Atomistic Structure and Dynamics of Polyethylene During High-Pressure Radical Polymerization via Machine Learning Force Fields",
-    "authors": "BK Gunawardana, T Shah, B Azizova, D Ranabhat, Y Song, A Shastri, S Ghose, TE Gartner III, <strong>HY Ko</strong>",
+    "authors": "<span class=\"group-member\">BK Gunawardana</span>, <span class=\"group-member\">T Shah</span>, B Azizova, <span class=\"group-member\">D Ranabhat</span>, <span class=\"group-member\">Y Song</span>, <span class=\"group-member\">A Shastri</span>, <span class=\"group-member\">S Ghose</span>, TE Gartner III, <strong>HY Ko</strong>",
     "year": "2026",
     "date": "2026-08",
     "url": "https://doi.org/10.48550/ARXIV.2608.21741",
@@ -32,7 +32,7 @@
   {
     "doi": "10.1021/acs.chemmater.6c00311",
     "title": "Rational Design of Bimetallic 2D Covalent Organic Frameworks for Interlayer Electrocatalytic Urea Production from N<sub>2</sub> and CO<sub>2</sub>",
-    "authors": "S Maiti, K Dhakal, Y Song, A Kafle, D Ranabhat, L Chen, <strong>HY Ko</strong>, AK Gupta, R Roknuzzaman, G Verma, K Biradha, F D’Souza, T AlShahrani, S Ma",
+    "authors": "S Maiti, K Dhakal, <span class=\"group-member\">Y Song</span>, A Kafle, <span class=\"group-member\">D Ranabhat</span>, L Chen, <strong>HY Ko</strong>, AK Gupta, R Roknuzzaman, G Verma, K Biradha, F D’Souza, T AlShahrani, S Ma",
     "year": "2026",
     "date": "2026-05-19",
     "url": "https://doi.org/10.1021/acs.chemmater.6c00311",

@@ -24,7 +24,7 @@ One-time setup: in the repository's **Settings > Actions > General**, turn on **
 
 ## Add a person
 
-Edit `_data/team_members.yml` and put a square photo in `images/teampic/`. Without a photo, a placeholder is shown.
+Edit `_data/team_members.yml` and put a square photo in `images/teampic/`. Without a photo, a placeholder is shown. When someone leaves, set `level: -1` instead of deleting them: everyone in this file, alumni included, is underlined in the publication list the next time the sync runs. Names must match Zotero (first name and surname).
 
 ## Add news
 

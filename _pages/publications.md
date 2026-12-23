@@ -17,6 +17,8 @@ permalink: /publications/
 </div>
 </div>
 
+<p><small><strong>HY Ko</strong> is shown in bold, and <span class="group-member">group members</span> (current and former) are underlined.</small></p>
+
 {% assign years = site.data.publications | group_by: "year" %}
 {% for year in years %}
 <h4>{{ year.name }}</h4>

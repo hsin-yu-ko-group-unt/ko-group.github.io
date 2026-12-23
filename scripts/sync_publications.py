@@ -24,6 +24,7 @@ API = f"https://api.zotero.org/groups/{GROUP}/items/top"
 DATA = pathlib.Path(__file__).resolve().parent.parent / "_data"
 OUT = DATA / "publications.json"
 EXTRAS = DATA / "publication_extras.yml"
+TEAM = DATA / "team_members.yml"
 PAPER_TYPES = {"journalArticle", "preprint", "conferencePaper", "bookSection", "book", "thesis"}
 MAX_LOST = 3  # refuse to drop more papers than this in one run
 
@@ -79,6 +80,24 @@ def format_title(title):
     return FORMULA.sub(lambda m: re.sub(r"(\d)", r"<sub>\1</sub>", m[1]), clean(title))
 
 
+def name_key(first, last):
+    """First given name and surname, so that people who share initials are not confused."""
+    given = re.split(r"[\s.]+", first.strip())[0]
+    return given.lower(), last.strip().lower()
+
+
+def load_members():
+    """Everyone in team_members.yml, alumni included."""
+    members = set()
+    for name in re.findall(r"^- name:\s*(.+?)\s*$", TEAM.read_text("utf-8"), re.M):
+        first, _, last = re.sub(r"^(Dr|Prof)\.\s+", "", name.strip("\"'")).rpartition(" ")
+        members.add(name_key(first, last))
+    return members
+
+
+MEMBERS = load_members()
+
+
 def format_author(creator):
     if creator.get("name"):
         return clean(creator["name"])
@@ -89,6 +108,8 @@ def format_author(creator):
     name = AUTHOR_FIXES.get(name, name)
     if last == "Ko" and initials.startswith("HY"):
         return f"<strong>{clean(name)}</strong>"
+    if name_key(first, last) in MEMBERS:
+        return f'<span class="group-member">{clean(name)}</span>'
     return clean(name)
 
 
