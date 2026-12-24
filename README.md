@@ -24,7 +24,7 @@ One-time setup: in the repository's **Settings > Actions > General**, turn on **
 
 ## Add a person
 
-Edit `_data/team_members.yml` and put a square photo in `images/teampic/`. Without a photo, a placeholder is shown. For a personal page, copy a file in `_pages/team/` such as `teresa_shah.md` and change the name in it; the Team page then links to it. Degrees (`education`) and `bio` appear only on the personal page, and anything written below the second `---` in the file is added there too. When someone leaves, set `level: -1` instead of deleting them: everyone in this file, alumni included, is shown in bold green in the publication list the next time the sync runs. Names must match Zotero (first name and surname).
+Edit `_data/team_members.yml` and put a square photo in `images/teampic/`. Without a photo, a placeholder is shown. For a personal page, copy a file in `_pages/team/` such as `teresa_shah.md` and change the name in it; the Team page then links to it, except for undergraduate and TAMS students (`level: 1`). Degrees (`education`) and `bio` appear only on the personal page, and anything written below the second `---` in the file is added there too. When someone leaves, set `level: -1` instead of deleting them: everyone in this file, alumni included, is shown in bold green in the publication list the next time the sync runs. Names must match Zotero (first name and surname).
 
 ## Add news
 
