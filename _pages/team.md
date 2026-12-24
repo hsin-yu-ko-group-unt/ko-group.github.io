@@ -33,7 +33,7 @@ permalink: /team/
 {% endfor %}
 </div>
 
-<h3><a href="{{ site.baseurl }}/team/alumni">KRG Alumni</a></h3>
+<h3><a href="{{ site.baseurl }}/team/alumni">Alumni</a></h3>
 <ul class="alumni-list">
 {% for member in site.data.team_members %}{% if member.level == -1 %}<li>{% include alumnus.html person=member %}</li>
 {% endif %}{% endfor %}</ul>
