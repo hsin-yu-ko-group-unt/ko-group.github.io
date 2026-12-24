@@ -23,12 +23,12 @@ Hsin-Yu Ko is an Assistant Professor of Theoretical and Computational Chemistry 
 
 **2026**
 - ACS Southwest Regional Meeting, Fort Worth
+- Chemistry Seminar, Southern Methodist University
 - ACS Southeastern Regional Meeting, Memphis (two talks)
 - ACS Fall Meeting
 - AI Meets Quantum: A Cross-Disciplinary Research Symposium, UNT
 
 **2025**
-- Chemistry Seminar, Southern Methodist University
 - Chemistry and Biochemistry Seminar, Texas Woman's University
 - Materials Science and Engineering Graduate Seminar, UNT
 - Mathematical Sciences Colloquium, Rensselaer Polytechnic Institute
