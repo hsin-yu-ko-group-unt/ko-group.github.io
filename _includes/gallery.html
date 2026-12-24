@@ -10,14 +10,12 @@
 {% endfor %}</div>
 <button type="button" class="gallery-prev" aria-label="Previous photos" hidden>&#8249;</button>
 <button type="button" class="gallery-next" aria-label="Next photos" hidden>&#8250;</button>
-<button type="button" class="gallery-toggle" hidden>Pause</button>
 </div>
 </div>
 <script>
   (function () {
     var box = document.querySelector('.gallery'), strip = box.querySelector('.gallery-strip');
     var prev = box.querySelector('.gallery-prev'), next = box.querySelector('.gallery-next');
-    var toggle = box.querySelector('.gallery-toggle');
     var photos = Array.prototype.slice.call(strip.children);
 
     // Random order on every visit
@@ -31,7 +29,7 @@
     if (strip.scrollWidth < strip.clientWidth * 2.5) return;
 
     var calm = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
-    var stopped = false, hover = false, holdUntil = 0, position = null, last = 0, idle;
+    var hover = false, holdUntil = 0, position = null, last = 0, idle;
 
     function step(index) { return strip.children[index + 1].offsetLeft - strip.children[index].offsetLeft; }
     function jump(left) { strip.scrollTo({ left: left, behavior: 'instant' }); }
@@ -63,7 +61,7 @@
     function frame(now) {
       var elapsed = Math.min(now - last, 100);
       last = now;
-      if (stopped || hover || now < holdUntil || strip.matches(':focus-visible') || strip.querySelector(':focus-visible')) {
+      if (hover || now < holdUntil || strip.matches(':focus-visible') || strip.querySelector(':focus-visible')) {
         position = null;
       } else {
         if (position === null || Math.abs(position - strip.scrollLeft) > 3) position = strip.scrollLeft;
@@ -84,8 +82,6 @@
     }
     prev.onclick = function () { move(-1); };
     next.onclick = function () { move(1); };
-    function label() { toggle.textContent = stopped ? 'Play' : 'Pause'; toggle.setAttribute('aria-label', toggle.textContent + ' photo gallery'); }
-    toggle.onclick = function () { stopped = !stopped; label(); };
 
     // Wait while a visitor looks at, swipes or tabs through the photos
     strip.addEventListener('pointerenter', function (event) { hover = event.pointerType === 'mouse'; });
@@ -100,8 +96,7 @@
     });
 
     box.className += ' looping';
-    prev.hidden = next.hidden = toggle.hidden = false;
-    label();
+    prev.hidden = next.hidden = false;
     recycle(1);
     jump(step(0));
     requestAnimationFrame(frame);
