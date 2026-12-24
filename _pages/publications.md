@@ -2,19 +2,17 @@
 title: "Ko Research Group - Publications"
 layout: gridlay
 description: "Publications of the Ko Research Group in theoretical and computational condensed-phase chemistry."
+wide: true
 permalink: /publications/
 ---
 
 
-<div class="row">
-<div class="col-sm-4">
-### Publications
-[Google Scholar Citations](https://scholar.google.com/citations?user=XIkT2kwAAAAJ&hl=en)
+<div class="page-banner" markdown="0">
+<div>
+<h3>Publications</h3>
+<p><a href="https://scholar.google.com/citations?user=XIkT2kwAAAAJ&amp;hl=en">Google Scholar Citations</a></p>
 </div>
-
-<div class="col-sm-8">
-<img src="{{ site.baseurl }}/images/themepic/publications_banner/publications_banner.webp" alt="" width="100%" align="right"/>
-</div>
+<img src="{{ site.baseurl }}/images/themepic/publications_banner/publications_banner.webp" alt="">
 </div>
 
 <p><small><span class="group-member">Members of our group</span> (current and former) are shown in bold green.</small></p>

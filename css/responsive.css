@@ -46,6 +46,11 @@ h6, .h6 { font-size: 0.85em; }
 .paper-card img { float: left; width: 33%; }
 #homeid .paper-card img, #gridid .paper-card img { margin: 16px 22px 6px 0; border-radius: 10%; box-shadow: 2px 2px 5px #888888; }
 
+/* Page title with a picture beside it, or below it in small windows */
+.page-banner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.5rem 2rem; margin-bottom: 1.5rem; }
+.page-banner h3 { margin-top: 0; }
+#gridid .page-banner img { flex: 0 1 40rem; min-width: 0; max-width: 100%; margin: 0; }
+
 /* Group members in author lists */
 .group-member { font-weight: 700; color: #00853e; }
 
