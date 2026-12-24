@@ -25,7 +25,7 @@
     // Too few photos to loop: leave a plain row
     if (strip.scrollWidth < strip.clientWidth * 2.5) return;
 
-    var hover = false, holdUntil = 0, glide = 0, pageWheel = -1000, position = null, last = 0, idle;
+    var hover = false, holdUntil = 0, glide = 0, position = null, last = 0, idle;
 
     function step(index) { return strip.children[index + 1].offsetLeft - strip.children[index].offsetLeft; }
     function jump(left) { strip.scrollTo({ left: left, behavior: 'instant' }); }
@@ -58,7 +58,7 @@
       var elapsed = Math.min(now - last, 100);
       last = now;
       if (Math.abs(glide) > 0.5) {
-        // Ease towards where the mouse wheel asked to go
+        // Ease towards where the visitor scrolled
         var part = glide * (1 - Math.exp(-elapsed / 120));
         glide -= part;
         if (position === null) position = strip.scrollLeft;
@@ -80,17 +80,13 @@
 
     function hold(ms) { holdUntil = performance.now() + ms; }
 
-    // The mouse wheel moves the photos while the mouse is over them. A scroll that
-    // began elsewhere on the page keeps scrolling the page.
-    window.addEventListener('wheel', function (event) {
-      if (!strip.contains(event.target)) pageWheel = event.timeStamp;
-    }, { passive: true, capture: true });
+    // Sideways swipes on a trackpad and Shift + wheel move the photos; a plain wheel scrolls the page
     strip.addEventListener('wheel', function (event) {
-      if (event.ctrlKey) return;
-      if (event.timeStamp - pageWheel < 300) { pageWheel = event.timeStamp; return; }
+      var sideways = Math.abs(event.deltaX) > Math.abs(event.deltaY);
+      if (event.ctrlKey || !(sideways || event.shiftKey)) return;
       event.preventDefault();
       var unit = event.deltaMode === 1 ? 40 : event.deltaMode === 2 ? strip.clientWidth : 1;
-      glide += (Math.abs(event.deltaX) > Math.abs(event.deltaY) ? event.deltaX : event.deltaY) * unit;
+      glide += (sideways ? event.deltaX : event.deltaY) * unit;
     }, { passive: false });
 
     // Wait while a visitor looks at, swipes or tabs through the photos
