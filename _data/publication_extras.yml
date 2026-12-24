@@ -1,6 +1,6 @@
 # Hand-edited details for papers listed in _data/publications.json, keyed by lowercase DOI.
 # Every field is optional:
-#   recent: 1           show under "Recent Work" on the home page, in this order (1-6)
+#   recent: 1           show under "Recent Work" on the Home and Research pages, in this order (1-6)
 #   highlight: true     show under "Selected Earlier Work" on the Research page
 #   image:              file in images/pubpic/
 #   image_alt:          what the image shows

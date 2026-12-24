@@ -27,6 +27,10 @@ Our applications, often alongside experiments, include:
 
 </div>
 
+### Recent Work
+
+{% include recent-work.html %}
+
 ### Selected Earlier Work
 
 {% assign highlights = "" | split: "" %}

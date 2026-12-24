@@ -16,18 +16,4 @@ Our group also aims to provide **Digital Twins** to augment experiments via mach
 
 ### Recent Work
 
-<div class="card-grid" markdown="0">
-{% for position in (1..6) %}
-{% for work in site.data.publications %}
-{% assign extra = site.data.publication_extras[work.doi] %}
-{% if extra.recent == position %}
-<div class="well paper-card">
-<a class="paper-figure" href="{{ work.url }}"><img src="{{ site.baseurl }}/images/pubpic/{{ extra.image }}" alt="{{ extra.image_alt | escape }}" loading="lazy" /></a>
-<pubtit>{{ work.title }}</pubtit>
-<p>{{ extra.description }}</p>
-<p class="citation">{{ work.authors }}, <strong><a href="{{ work.url }}">{{ work.display }}</a></strong></p>
-</div>
-{% endif %}
-{% endfor %}
-{% endfor %}
-</div>
+{% include recent-work.html %}
