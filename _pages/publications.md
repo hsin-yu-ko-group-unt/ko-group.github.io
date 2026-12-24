@@ -8,7 +8,7 @@ permalink: /publications/
 
 
 ### Publications
-[Google Scholar Citations](https://scholar.google.com/citations?user=XIkT2kwAAAAJ&hl=en)
+[Google Scholar Page](https://scholar.google.com/citations?user=XIkT2kwAAAAJ&hl=en)
 
 <p><small><span class="group-member">Members of our group</span> (current and former) are shown in bold green.</small></p>
 
