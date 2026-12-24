@@ -9,13 +9,7 @@ permalink: /team/
 
 <!-- ### Gallery -->
 
-<script src="https://cdn.jsdelivr.net/npm/publicalbum@latest/embed-ui.min.js" async></script>
-<div class="pa-gallery-player-widget" style="width:100%; height:300px;"
-  data-link="{{ site.data.gallery.url }}"
-  data-title="{{ site.data.gallery.title | escape }}"
-  data-description="Shared album · Tap to view!">
-{% for photo in site.data.gallery.photos %}  <object data="{{ photo }}=w1920-h1080"></object>
-{% endfor %}</div>
+{% include gallery.html %}
 
 
 

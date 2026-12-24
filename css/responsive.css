@@ -49,9 +49,20 @@ h6, .h6 { font-size: 0.85em; }
 /* Group members in author lists */
 .group-member { text-decoration: underline; text-underline-offset: 0.15em; }
 
+/* Photo gallery: a row of photos that fills the width and scrolls sideways */
+.gallery { position: relative; margin-bottom: 1.5rem; }
+.gallery-strip { display: flex; gap: 0.5rem; overflow-x: auto; scroll-behavior: smooth; scrollbar-width: thin; }
+.gallery-strip a { flex: none; }
+#gridid .gallery-strip img { display: block; height: 18rem; height: clamp(12rem, 24vw, 20rem); width: auto; max-width: none; margin: 0; border-radius: 6px; box-shadow: none; background: #e3e7e4; }
+.gallery button { position: absolute; top: 6rem; top: calc(clamp(12rem, 24vw, 20rem) / 2 - 1.375rem); width: 2.75rem; height: 2.75rem; border: 0; border-radius: 50%; background: rgba(0, 0, 0, 0.6); color: #fff; font-size: 1.75rem; line-height: 1; }
+.gallery button[hidden] { display: none; }
+.gallery button:hover, .gallery button:focus { background: rgba(0, 0, 0, 0.85); }
+.gallery-prev { left: 0.5rem; }
+.gallery-next { right: 0.5rem; }
+.gallery-title { margin: 0.25rem 0 0; font-size: 0.85em; }
+
 /* People */
 .member { display: flex; gap: 1.5rem; align-items: flex-start; margin-bottom: 1.25rem; }
-.pa-gallery-player-widget { margin-bottom: 1.5rem; }
 .team-grid .member { margin-bottom: 0; }
 .member-photo { flex: 0 0 9.5rem; max-width: 38%; }
 #gridid .member-photo img { width: 100%; margin: 0; }

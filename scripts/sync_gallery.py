@@ -19,7 +19,7 @@ import urllib.request
 ALBUM = ("https://photos.google.com/share/AF1QipM-QvljtsruhcwyHid_zXS4fZNWvyErI8nvgdczcUd0xo8LAcKhV4CFjPQC9A9Vhg"
          "?key=amVpNFJxVkZ5S2E2OXpmZVNXZzBlRUd2VXpuMnBn")
 OUT = pathlib.Path(__file__).resolve().parent.parent / "_data" / "gallery.json"
-PHOTO = re.compile(r'\["AF1Qip[\w-]+",\["(https://lh3\.googleusercontent\.com/pw/[\w-]+)",\d+,\d+')
+PHOTO = re.compile(r'\["AF1Qip[\w-]+",\["(https://lh3\.googleusercontent\.com/pw/[\w-]+)",(\d+),(\d+)')
 TITLE = re.compile(r'<meta property="og:title" content="([^"]*)"')
 
 
@@ -28,7 +28,8 @@ def main():
     with urllib.request.urlopen(request, timeout=60) as response:
         page = response.read().decode("utf-8")
 
-    photos = list(dict.fromkeys(PHOTO.findall(page)))
+    photos = [{"src": src, "width": int(width), "height": int(height)}
+              for src, width, height in dict.fromkeys(PHOTO.findall(page))]
     title = TITLE.search(page)
     old = json.loads(OUT.read_text("utf-8")) if OUT.exists() else {"photos": []}
     if not title or not photos or len(photos) < len(old["photos"]) / 2:
@@ -38,7 +39,8 @@ def main():
     name = re.sub(r"\s+", " ", html.unescape(title[1])).strip()
     gallery = {"title": name, "url": ALBUM, "photos": photos}
     OUT.write_text(json.dumps(gallery, indent=2, ensure_ascii=False) + "\n", "utf-8")
-    added, removed = set(photos) - set(old["photos"]), set(old["photos"]) - set(photos)
+    before, after = ({p["src"] for p in g["photos"]} for g in (old, gallery))
+    added, removed = after - before, before - after
     print(f"{name}: {len(photos)} photos, {len(added)} added, {len(removed)} removed")
 
 
