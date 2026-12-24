@@ -7,13 +7,8 @@ permalink: /publications/
 ---
 
 
-<div class="page-banner" markdown="0">
-<div>
-<h3>Publications</h3>
-<p><a href="https://scholar.google.com/citations?user=XIkT2kwAAAAJ&amp;hl=en">Google Scholar Citations</a></p>
-</div>
-<img src="{{ site.baseurl }}/images/themepic/publications_banner/publications_banner.webp" alt="">
-</div>
+### Publications
+[Google Scholar Citations](https://scholar.google.com/citations?user=XIkT2kwAAAAJ&hl=en)
 
 <p><small><span class="group-member">Members of our group</span> (current and former) are shown in bold green.</small></p>
 
