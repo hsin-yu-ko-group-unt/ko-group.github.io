@@ -23,7 +23,7 @@ h6, .h6 { font-size: 0.85em; }
 /* Page width: text pages stay readable, card pages use large windows */
 .container-fluid { max-width: 62rem; }
 .navbar > .container-fluid, .container-fluid.wide { max-width: 87.5rem; }
-#homeid > p, #homeid > ul { max-width: 44em; }
+#homeid > p, #homeid > ul, .prose { max-width: 44em; }
 
 /* Home: news beside the main column, or in a row below it */
 @media (min-width: 62em) {

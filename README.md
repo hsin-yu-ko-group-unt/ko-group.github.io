@@ -17,7 +17,7 @@ Add the paper to the public Zotero group [Ko-Research (public)](https://www.zote
   Code: 10.5281/zenodo.7654321
   ```
 
-- **Research highlights:** edit `_data/publication_extras.yml` (`recent` and `highlight` choose what the home page shows). Images go in `images/pubpic/`.
+- **Research highlights:** edit `_data/publication_extras.yml` (`recent` puts a paper on the home page, `highlight` on the Research page). Images go in `images/pubpic/`.
 - `_data/publications.json` is generated, so do not edit it by hand.
 
 One-time setup: in the repository's **Settings > Actions > General**, turn on **Allow GitHub Actions to create and approve pull requests**. GitHub pauses scheduled workflows after 60 days without repository activity; re-enable them on the Actions tab.
