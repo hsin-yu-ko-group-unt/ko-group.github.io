@@ -5,7 +5,7 @@ description: "Hsin-Yu Ko, Assistant Professor of Theoretical and Computational C
 permalink: /team/hsin-yu_ko
 ---
 
-### Hsin-Yu Ko
+### Dr. Hsin-Yu Ko
 
 {% assign pi = site.data.pi.about | first %}
 {% include member.html person=pi profile=true %}
