@@ -8,14 +8,11 @@
 <div class="gallery-strip" tabindex="0" role="region" aria-label="Photo gallery">
 {% for photo in gallery.photos reversed %}<a href="{{ gallery.url }}" target="_blank" rel="noopener"><img src="{{ photo.src }}=h640" width="{{ photo.width }}" height="{{ photo.height }}" alt="Photo of the Ko Research Group" referrerpolicy="no-referrer" loading="lazy"></a>
 {% endfor %}</div>
-<button type="button" class="gallery-prev" aria-label="Previous photos" hidden>&#8249;</button>
-<button type="button" class="gallery-next" aria-label="Next photos" hidden>&#8250;</button>
 </div>
 </div>
 <script>
   (function () {
     var box = document.querySelector('.gallery'), strip = box.querySelector('.gallery-strip');
-    var prev = box.querySelector('.gallery-prev'), next = box.querySelector('.gallery-next');
     var photos = Array.prototype.slice.call(strip.children);
 
     // Random order on every visit
@@ -28,8 +25,7 @@
     // Too few photos to loop: leave a plain row
     if (strip.scrollWidth < strip.clientWidth * 2.5) return;
 
-    var calm = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
-    var hover = false, holdUntil = 0, position = null, last = 0, idle;
+    var hover = false, holdUntil = 0, glide = 0, pageWheel = -1000, position = null, last = 0, idle;
 
     function step(index) { return strip.children[index + 1].offsetLeft - strip.children[index].offsetLeft; }
     function jump(left) { strip.scrollTo({ left: left, behavior: 'instant' }); }
@@ -61,7 +57,16 @@
     function frame(now) {
       var elapsed = Math.min(now - last, 100);
       last = now;
-      if (hover || now < holdUntil || strip.matches(':focus-visible') || strip.querySelector(':focus-visible')) {
+      if (Math.abs(glide) > 0.5) {
+        // Ease towards where the mouse wheel asked to go
+        var part = glide * (1 - Math.exp(-elapsed / 120));
+        glide -= part;
+        if (position === null) position = strip.scrollLeft;
+        if (position + part < 1) recycle(1 - part);
+        position += part;
+        jump(position);
+        if (position > step(0) + step(1)) recycle(1);
+      } else if (hover || now < holdUntil || strip.matches(':focus-visible') || strip.querySelector(':focus-visible')) {
         position = null;
       } else {
         if (position === null || Math.abs(position - strip.scrollLeft) > 3) position = strip.scrollLeft;
@@ -74,14 +79,19 @@
     }
 
     function hold(ms) { holdUntil = performance.now() + ms; }
-    function move(direction) {
-      hold(1500);
-      var distance = strip.clientWidth * 0.8;
-      recycle(direction < 0 ? distance + 1 : 1);
-      strip.scrollBy({ left: direction * distance, behavior: calm ? 'instant' : 'smooth' });
-    }
-    prev.onclick = function () { move(-1); };
-    next.onclick = function () { move(1); };
+
+    // The mouse wheel moves the photos while the mouse is over them. A scroll that
+    // began elsewhere on the page keeps scrolling the page.
+    window.addEventListener('wheel', function (event) {
+      if (!strip.contains(event.target)) pageWheel = event.timeStamp;
+    }, { passive: true, capture: true });
+    strip.addEventListener('wheel', function (event) {
+      if (event.ctrlKey) return;
+      if (event.timeStamp - pageWheel < 300) { pageWheel = event.timeStamp; return; }
+      event.preventDefault();
+      var unit = event.deltaMode === 1 ? 40 : event.deltaMode === 2 ? strip.clientWidth : 1;
+      glide += (Math.abs(event.deltaX) > Math.abs(event.deltaY) ? event.deltaX : event.deltaY) * unit;
+    }, { passive: false });
 
     // Wait while a visitor looks at, swipes or tabs through the photos
     strip.addEventListener('pointerenter', function (event) { hover = event.pointerType === 'mouse'; });
@@ -96,7 +106,6 @@
     });
 
     box.className += ' looping';
-    prev.hidden = next.hidden = false;
     recycle(1);
     jump(step(0));
     requestAnimationFrame(frame);
