@@ -1,0 +1,11 @@
+---
+layout: gridlay
+---
+{% comment %} Personal page. The details come from the entry in _data/team_members.yml named by page.member. {% endcomment %}
+{% assign person = site.data.team_members | where: "name", page.member | first %}
+<h3>{{ person.name }}</h3>
+{% include member.html person=person profile=true %}
+{% if person.bio %}<h4>Bio</h4>
+{{ person.bio | markdownify }}{% endif %}
+{{ content }}
+<p><a href="{{ site.baseurl }}/team/">Back to Team</a></p>

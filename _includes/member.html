@@ -2,7 +2,7 @@
   One person's photo and details.
   person: an entry from team_members.yml or pi/about.yml
   link:   profile page (optional)
-  heading: false hides the name, for profile pages that already show it
+  profile: true on the personal page: shows the degrees and leaves out the name, which is the page title
 {% endcomment %}
 {% assign person = include.person %}
 <div class="member">
@@ -10,10 +10,10 @@
   <img src="{{ site.baseurl }}/images/teampic/{{ person.photo | default: 'placeholder.svg' }}" alt="{% if person.photo %}Photo of {{ person.name }}{% endif %}" class="img-responsive" loading="lazy"/>
 </div>
 <div class="member-info">
-{% unless include.heading == false %}<h3>{% if include.link %}<a href="{{ include.link }}">{{ person.name }}</a>{% else %}{{ person.name }}{% endif %}</h3>{% endunless %}
+{% unless include.profile %}<h3>{% if include.link %}<a href="{{ include.link }}">{{ person.name }}</a>{% else %}{{ person.name }}{% endif %}</h3>{% endunless %}
 <h4>{{ person.info }}</h4>
 {% if person.email %}<p>&#128231; <a href="mailto:{{ person.email }}">{{ person.email }}</a></p>{% endif %}
-{% if person.education %}
+{% if include.profile and person.education %}
 <ul>
 {% for degree in person.education %}<li>{{ degree }}</li>
 {% endfor %}</ul>

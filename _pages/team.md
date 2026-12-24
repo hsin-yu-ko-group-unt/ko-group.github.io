@@ -23,7 +23,9 @@ permalink: /team/
 {% for member in site.data.team_members %}
 {% assign member_level = member.level | append: "" %}
 {% if member_level == level %}
-{% include member.html person=member %}
+{% assign profile = site.pages | where: "member", member.name | first %}
+{% if profile %}{% assign profile_link = site.baseurl | append: profile.url %}{% else %}{% assign profile_link = nil %}{% endif %}
+{% include member.html person=member link=profile_link %}
 {% endif %}
 {% endfor %}
 {% endfor %}
