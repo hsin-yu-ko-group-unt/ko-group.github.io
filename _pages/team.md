@@ -17,9 +17,9 @@ permalink: /team/
 
 {% assign pi_page = site.baseurl | append: "/team/hsin-yu_ko" %}
 {% assign pi = site.data.pi.about | first %}
-{% include member.html person=pi link=pi_page %}
 
 <div class="team-grid" markdown="0">
+{% include member.html person=pi link=pi_page %}
 {% assign levels = "3,2,1" | split: "," %}
 {% for level in levels %}
 {% for member in site.data.team_members %}
