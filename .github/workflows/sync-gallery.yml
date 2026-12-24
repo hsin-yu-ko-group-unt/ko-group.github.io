@@ -1,0 +1,38 @@
+name: Sync photo gallery from Google Photos
+
+on:
+  schedule:
+    - cron: "41 11 * * *" # daily
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency: sync-gallery
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - name: Read the album
+        run: python3 scripts/sync_gallery.py | tee -a "$GITHUB_STEP_SUMMARY"
+        shell: bash # stops the job if the script fails
+      - name: Publish changes
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add _data/gallery.json
+          if git diff --cached --quiet; then
+            echo "Nothing changed."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update photo gallery"
+          git pull --rebase
+          git push
+          # Commits made by a workflow do not start a Pages build by themselves.
+          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"

@@ -30,6 +30,10 @@ Edit `_data/team_members.yml` and put a square photo in `images/teampic/`. Witho
 
 Add an entry at the top of `_data/news.yml`. Put the picture in `images/newspic/`, resized to about 1200 pixels (for example `cwebp -resize 1200 0 photo.jpg -o photo-web.webp`), and give its path relative to that folder.
 
+## Photo gallery
+
+Add photos to the shared Google Photos album. A daily GitHub Action copies the photo list to `_data/gallery.json` and publishes it directly. To run it sooner, open **Actions > Sync photo gallery from Google Photos > Run workflow**. To use another album, change `ALBUM` in `scripts/sync_gallery.py`. Because the Action commits to `gh-pages`, run `git pull --rebase` before you push.
+
 ## Credits
 
 Based on the [Allan Lab website](https://github.com/mpa139/allanlab), released under the MIT License.
