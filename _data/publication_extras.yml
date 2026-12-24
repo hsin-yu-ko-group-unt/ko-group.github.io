@@ -17,19 +17,19 @@
   recent: 2
   image: 2026_arXiv_PE.webp
   image_alt: "Simulation snapshot of a long polyethylene chain, in red, surrounded by ethylene"
-  description: "In this collaboration with Thomas E. Gartner III and Bicha Azizova at Lehigh University, we show that machine-learning force fields trained on short polyethylene oligomers at the hybrid DFT level remain accurate and stable for much longer chains. This gives access to the atomistic structure and dynamics of polyethylene under high-pressure polymerization conditions."
+  description: "In this collaboration with Thomas E. Gartner III and Bicha Azizova at Lehigh University, we show that machine-learning force fields trained on short polyethylene oligomers remain accurate and stable for much longer chains. This gives access to the structure and dynamics of polyethylene under high-pressure polymerization conditions."
 
 "10.1021/acs.chemmater.6c00311":
   recent: 3
   image: 2026_ChemMater_COF_urea.webp
   image_alt: "Nitrogen and carbon dioxide combining into urea between two layers of a covalent organic framework"
-  description: "In this collaboration with the experimental groups of Shengqian Ma and Francis D’Souza at UNT, iron and cobalt sites were precisely built into a two-dimensional covalent organic framework, creating a catalyst that makes urea directly from N<sub>2</sub> and CO<sub>2</sub> under mild conditions. Our DFT calculations complement the experiments by explaining how the two metals work together: cobalt converts CO<sub>2</sub> to CO, iron activates N<sub>2</sub>, and the space between layers eases C–N coupling."
+  description: "In this collaboration with the experimental groups of Shengqian Ma and Francis D’Souza at UNT, iron and cobalt sites in a two-dimensional covalent organic framework make urea directly from N<sub>2</sub> and CO<sub>2</sub> under mild conditions. Our DFT calculations complement the experiments by explaining how the two metals work together."
 
 "10.1038/s41929-026-01627-3":
   recent: 4
   image: 2026_NatCatal_Ru_TiO2.webp
   image_alt: "Ruthenium particles of equal size on titanium dioxide at high and low density"
-  description: "Led by Linxiao Chen at UNT and János Szanyi at Pacific Northwest National Laboratory, this work introduces a synthesis strategy that keeps ruthenium particles the same size and shape while their density changes 16-fold. This allowed the team to isolate the effect of particle density in polyolefin hydrogenolysis: long polymer chains adsorb on several particles at once, which changes the selectivity and mechanism. DFT calculations support the experiments by explaining the stability of the lattice-matched oxide interface behind the synthesis."
+  description: "Led by Linxiao Chen at UNT and János Szanyi at Pacific Northwest National Laboratory, this work isolates the effect of particle density in polyolefin hydrogenolysis by keeping ruthenium particles the same size and shape. DFT calculations support the experiments by explaining the stability of the oxide interface behind the synthesis."
 
 "10.1021/acs.jctc.2c00827":
   highlight: true

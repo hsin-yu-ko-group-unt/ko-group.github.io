@@ -17,7 +17,7 @@ permalink: /publications/
 <h4>{{ year.name }}</h4>
 <ul>
 {% for work in year.items %}
-  <li> {{ work.authors }}, <em>"{{ work.title }},"</em> <strong><a href="{{ work.url }}">{{ work.display }}</a></strong>{% for resource in work.resources %} [<a href="{{ resource.url }}">{{ resource.label }}</a>]{% endfor %} </li>
+  <li class="citation"> {{ work.authors }}, <em>"{{ work.title }},"</em> <strong><a href="{{ work.url }}">{{ work.display }}</a></strong>{% for resource in work.resources %} [<a href="{{ resource.url }}">{{ resource.label }}</a>]{% endfor %} </li>
 {% endfor %}
 </ul>
 {% endfor %}

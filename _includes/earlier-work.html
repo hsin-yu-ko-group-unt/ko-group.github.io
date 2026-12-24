@@ -11,11 +11,11 @@
 {% for work in highlights %}
 {% assign extra = site.data.publication_extras[work.doi] %}
 <div class="well paper-card">
+{% if extra.image %}  <div class="paper-figure"><img src="{{ site.baseurl }}/images/pubpic/{{ extra.image }}" alt="Graphic for {{ work.title | strip_html }}" loading="lazy" /></div>{% endif %}
   <pubtit>{{ work.title }}</pubtit>
-{% if extra.image %}  <img src="{{ site.baseurl }}/images/pubpic/{{ extra.image }}" alt="Graphic for {{ work.title | strip_html }}" class="img-responsive" loading="lazy" />{% endif %}
   {{ extra.description | markdownify }}
-  <p>{{ work.authors }}, <strong><a href="{{ work.url }}">{{ work.display }}</a></strong></p>
   {{ extra.news | markdownify }}
+  <p class="citation">{{ work.authors }}, <strong><a href="{{ work.url }}">{{ work.display }}</a></strong></p>
 </div>
 {% endfor %}
 </div>
