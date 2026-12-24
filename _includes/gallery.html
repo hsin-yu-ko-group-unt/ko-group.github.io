@@ -1,12 +1,18 @@
-{% comment %} Newest photos first, from _data/gallery.json (see scripts/sync_gallery.py). {% endcomment %}
+{% comment %}
+  Photos from _data/gallery.json (see scripts/sync_gallery.py), in random order and scrolling
+  slowly in a loop. data-seconds: how long one photo takes to scroll out.
+{% endcomment %}
 {% assign gallery = site.data.gallery %}
 {% comment %} Google's title is "Album name · date range"; show only the name. {% endcomment %}
 {% assign gallery_name = gallery.title | split: " · " | first %}
 <div class="gallery-band" markdown="0">
+<div class="gallery-head">
 <h3><a href="{{ gallery.url }}" target="_blank" rel="noopener">{{ gallery_name | escape }}</a></h3>
-<div class="gallery" markdown="0">
+<button type="button" class="gallery-toggle" hidden>Pause</button>
+</div>
+<div class="gallery" data-seconds="7">
 <div class="gallery-strip" tabindex="0" role="region" aria-label="Photo gallery">
-{% for photo in gallery.photos reversed %}<a href="{{ gallery.url }}" target="_blank" rel="noopener"><img src="{{ photo.src }}=h640" width="{{ photo.width }}" height="{{ photo.height }}" alt="Group photo {{ forloop.index }} of {{ forloop.length }}" referrerpolicy="no-referrer"{% if forloop.index > 4 %} loading="lazy"{% endif %}></a>
+{% for photo in gallery.photos reversed %}<a href="{{ gallery.url }}" target="_blank" rel="noopener"><img src="{{ photo.src }}=h640" width="{{ photo.width }}" height="{{ photo.height }}" alt="Photo of the Ko Research Group" referrerpolicy="no-referrer" loading="lazy"></a>
 {% endfor %}</div>
 <button type="button" class="gallery-prev" aria-label="Previous photos" hidden>&#8249;</button>
 <button type="button" class="gallery-next" aria-label="Next photos" hidden>&#8250;</button>
@@ -16,15 +22,93 @@
   (function () {
     var box = document.querySelector('.gallery'), strip = box.querySelector('.gallery-strip');
     var prev = box.querySelector('.gallery-prev'), next = box.querySelector('.gallery-next');
-    function update() {
-      prev.hidden = strip.scrollLeft < 5;
-      next.hidden = strip.scrollLeft + strip.clientWidth > strip.scrollWidth - 5;
+    var toggle = document.querySelector('.gallery-toggle');
+    var photos = Array.prototype.slice.call(strip.children);
+
+    // Random order on every visit
+    for (var i = photos.length - 1; i > 0; i--) {
+      var j = Math.floor(Math.random() * (i + 1)), swap = photos[i];
+      photos[i] = photos[j]; photos[j] = swap;
     }
-    prev.onclick = function () { strip.scrollLeft -= strip.clientWidth * 0.8; };
-    next.onclick = function () { strip.scrollLeft += strip.clientWidth * 0.8; };
-    strip.addEventListener('scroll', update);
-    window.addEventListener('resize', update);
-    window.addEventListener('load', update);
-    update();
+    photos.forEach(function (photo) { strip.appendChild(photo); });
+
+    // Too few photos to loop: leave a plain row
+    if (strip.scrollWidth < strip.clientWidth * 2.5) return;
+
+    var calm = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var stopped = calm, hover = false, holdUntil = 0, position = null, last = 0, idle;
+
+    function step(index) { return strip.children[index + 1].offsetLeft - strip.children[index].offsetLeft; }
+    function jump(left) { strip.scrollTo({ left: left, behavior: 'instant' }); }
+
+    // Photos that have left on one side come back on the other. One photo is kept
+    // hidden on the left so that visitors can also swipe back.
+    function recycle(room) {
+      var left = strip.scrollLeft, start = left;
+      while (left < room) {
+        strip.insertBefore(strip.lastElementChild, strip.firstElementChild);
+        left += step(0);
+      }
+      while (room === 1 && left > step(0) + step(1)) {
+        left -= step(0);
+        var photo = strip.firstElementChild, count = strip.children.length;
+        // Return to a random place near the end, so every round has a new order
+        var spot = strip.children[count - Math.floor(Math.random() * count / 3)] || null;
+        if (spot && spot.offsetLeft < start + strip.clientWidth * 2) spot = null;
+        strip.insertBefore(photo, spot);
+      }
+      if (left !== start) { jump(left); position = position === null ? null : left; }
+      // Load photos shortly before they appear
+      for (var k = 0; k < strip.children.length; k++) {
+        if (strip.children[k].offsetLeft > left + strip.clientWidth * 2) break;
+        strip.children[k].firstElementChild.loading = 'eager';
+      }
+    }
+
+    function frame(now) {
+      var elapsed = Math.min(now - last, 100);
+      last = now;
+      if (stopped || hover || now < holdUntil || box.querySelector(':focus-visible')) {
+        position = null;
+      } else {
+        if (position === null || Math.abs(position - strip.scrollLeft) > 3) position = strip.scrollLeft;
+        var average = strip.scrollWidth / strip.children.length;
+        position += average / (box.getAttribute('data-seconds') * 1000) * elapsed;
+        jump(position);
+        if (position > step(0) + step(1)) recycle(1);
+      }
+      requestAnimationFrame(frame);
+    }
+
+    function hold(ms) { holdUntil = performance.now() + ms; }
+    function move(direction) {
+      hold(1500);
+      var distance = strip.clientWidth * 0.8;
+      recycle(direction < 0 ? distance + 1 : 1);
+      strip.scrollBy({ left: direction * distance, behavior: calm ? 'instant' : 'smooth' });
+    }
+    prev.onclick = function () { move(-1); };
+    next.onclick = function () { move(1); };
+    function label() { toggle.textContent = stopped ? 'Play' : 'Pause'; toggle.setAttribute('aria-label', toggle.textContent + ' photo gallery'); }
+    toggle.onclick = function () { stopped = !stopped; label(); };
+
+    // Wait while a visitor looks at, swipes or tabs through the photos
+    box.addEventListener('pointerenter', function (event) { hover = event.pointerType === 'mouse'; });
+    box.addEventListener('pointerleave', function () { hover = false; });
+    ['touchstart', 'touchmove', 'touchend'].forEach(function (name) {
+      strip.addEventListener(name, function () { hold(2500); }, { passive: true });
+    });
+    strip.addEventListener('scroll', function () {
+      if (position !== null) return;
+      clearTimeout(idle);
+      idle = setTimeout(function () { recycle(1); }, 200);
+    });
+
+    box.className += ' looping';
+    prev.hidden = next.hidden = toggle.hidden = false;
+    label();
+    recycle(1);
+    jump(step(0));
+    requestAnimationFrame(frame);
   })();
 </script>
