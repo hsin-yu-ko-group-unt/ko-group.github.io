@@ -61,8 +61,8 @@ h6, .h6 { font-size: 0.85em; }
 .gallery { position: relative; }
 .gallery-strip { display: flex; gap: 0.5rem; overflow-x: auto; scroll-behavior: smooth; scrollbar-width: thin; scrollbar-color: #888 #000; }
 .gallery-strip a { flex: none; }
-#gridid .gallery-strip img { display: block; height: 18rem; height: clamp(12rem, 24vw, 20rem); width: auto; max-width: none; margin: 0; border-radius: 6px; box-shadow: none; background: #222; }
-.gallery button { position: absolute; top: 6rem; top: calc(clamp(12rem, 24vw, 20rem) / 2 - 1.375rem); width: 2.75rem; height: 2.75rem; border: 0; border-radius: 50%; background: rgba(0, 0, 0, 0.7); color: #fff; font-size: 1.75rem; line-height: 1; }
+#gridid .gallery-strip img { display: block; height: 12.6rem; height: clamp(8.4rem, 16.8vw, 14rem); width: auto; max-width: none; margin: 0; border-radius: 6px; box-shadow: none; background: #222; }
+.gallery button { position: absolute; top: 4.9rem; top: calc(clamp(8.4rem, 16.8vw, 14rem) / 2 - 1.375rem); width: 2.75rem; height: 2.75rem; border: 0; border-radius: 50%; background: rgba(0, 0, 0, 0.7); color: #fff; font-size: 1.75rem; line-height: 1; }
 .gallery button[hidden] { display: none; }
 .gallery button:hover, .gallery button:focus { background: rgba(0, 0, 0, 0.85); }
 .gallery-prev { left: 0.5rem; }
