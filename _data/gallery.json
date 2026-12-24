@@ -1,5 +1,5 @@
 {
-  "title": "KRG Gallery · Feb 27, 2025 – Mar 24, 2026 📸",
+  "title": "KRG Gallery · Feb 27, 2025 – Dec 24, 2026 📸",
   "url": "https://photos.google.com/share/AF1QipM-QvljtsruhcwyHid_zXS4fZNWvyErI8nvgdczcUd0xo8LAcKhV4CFjPQC9A9Vhg?key=amVpNFJxVkZ5S2E2OXpmZVNXZzBlRUd2VXpuMnBn",
   "photos": [
     {
@@ -38,6 +38,11 @@
       "height": 2448
     },
     {
+      "src": "https://lh3.googleusercontent.com/pw/AP1GczMTlo0Tb_tfzr4CntI3XhPCGo5gQ030wS8TN822sRefTi1mZuAGhegcH8mJARCSHJhO4weU-k5VIwgaLsmA3e_mm0VKrJNlJboPuvLTBWQe3yP2Plg",
+      "width": 4032,
+      "height": 2268
+    },
+    {
       "src": "https://lh3.googleusercontent.com/pw/AP1GczPihbmr4IBjArQ8uzBZcvW23pqWn7eZJG6q8hxddXhrAEwLexUIAdIahMpqs7d2zXC8-jijlINTcIy54_LE_Gxc7OICLvQ42s4Sg-VcfL_GuL7Osec",
       "width": 4032,
       "height": 3024
@@ -49,11 +54,6 @@
     },
     {
       "src": "https://lh3.googleusercontent.com/pw/AP1GczMrzWCJSYEcIkx4MbbVipP3h2R-sy4Tr6BJsmVIbbkwzn7BbK_k_2nLO2P0s7FB-CqPZqA9SquT1XuWlZIW1j4XWkHVPZk0hnyyNX4T7rA5CSZs1n0",
-      "width": 3264,
-      "height": 2448
-    },
-    {
-      "src": "https://lh3.googleusercontent.com/pw/AP1GczNeIszb9BVqMmFfj1vJlB5ImtFJZeti3vhAG8UsDRmlfK4KTO-VKpZzt-1jVBP0EjBlvvf1Gf91MRyhr62NTvc8rhDFI3gFnK9M7Y5OS1ZmxSUdzWY",
       "width": 3264,
       "height": 2448
     },
@@ -78,16 +78,6 @@
       "height": 3000
     },
     {
-      "src": "https://lh3.googleusercontent.com/pw/AP1GczNiQHoXokcgFh-wa3x8Q8r9xJ8RX5x-CCZlbZz5Sm7nma2t7RFlhSb6nCCwqRCJsG02G-TJRixe1JcBLPCtmKqNRnLYLpyACgANEf2l6d4nYV4gfZ8",
-      "width": 4000,
-      "height": 3000
-    },
-    {
-      "src": "https://lh3.googleusercontent.com/pw/AP1GczNbKxK-K6ehwqtDWJQOhoKs6Pg3MXQkYhl_H2ZdfkoQFyrky_MPW7683XgWcaLEUjwHrrSs1nUZ4Narf8qM50EK2QkQ3slDCrENyoL6huw8lq-37lQ",
-      "width": 3532,
-      "height": 2660
-    },
-    {
       "src": "https://lh3.googleusercontent.com/pw/AP1GczN7YOoF-_xiKSedyCS3e1Yke6mE6NoDqqMt9Ct9lpA-2dputn7QI6WiCTHfkHrafJGkLYCbDTWfeFejED-LDYAA8H21k64jPCzIAPUklSHBeAxUucc",
       "width": 2660,
       "height": 3532
@@ -96,6 +86,16 @@
       "src": "https://lh3.googleusercontent.com/pw/AP1GczPCy97-xcIBLO4AHG9ORvrFF-dNButc7RVfDYmomKpkmOqV9UBN6o0yEIiw4Kr6yE4etqLU33l1FgDndEYHbRqodav1aACH2xuVn85QtK2K1siKNHY",
       "width": 3533,
       "height": 2660
+    },
+    {
+      "src": "https://lh3.googleusercontent.com/pw/AP1GczO1ZP9OUZX50FvLRjcy-dkjfhQYTskKppdca521-0SPugc8WXvaOdo0lQONgB6fC1xKqUcBJze0NGWg-uopGhaZN0TzmZrMs5XqnAtJuCbILz9HIGJj",
+      "width": 4032,
+      "height": 3024
+    },
+    {
+      "src": "https://lh3.googleusercontent.com/pw/AP1GczPl6iivLrijXCJP9F8-MxJ_gS3fMkiMhYgywLHeiBPAwcHj8fsVQGMepDfpxnkp9gqXNYjTZ0qcFvmagkUeECsF3I8XBeKhxAfYOv8MTNXlL04EzUOT",
+      "width": 1770,
+      "height": 1328
     }
   ]
 }
