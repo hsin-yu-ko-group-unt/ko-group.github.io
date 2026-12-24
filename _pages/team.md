@@ -7,11 +7,8 @@ permalink: /team/
 ---
 
 
-{% assign pi_page = site.baseurl | append: "/team/hsin-yu_ko" %}
-{% assign pi = site.data.pi.about | first %}
-<div class="team-top" markdown="0">
-{% include member.html person=pi link=pi_page %}
-<div class="team-gallery">
+<!-- ### Gallery -->
+
 <script src="https://cdn.jsdelivr.net/npm/publicalbum@latest/embed-ui.min.js" async></script>
 <div class="pa-gallery-player-widget" style="width:100%; height:300px;"
   data-link="https://photos.google.com/share/AF1QipM-QvljtsruhcwyHid_zXS4fZNWvyErI8nvgdczcUd0xo8LAcKhV4CFjPQC9A9Vhg?key=amVpNFJxVkZ5S2E2OXpmZVNXZzBlRUd2VXpuMnBn"
@@ -34,8 +31,12 @@ permalink: /team/
   <object data="https://lh3.googleusercontent.com/pw/AP1GczP4F6ttAqcgs-U401YxZnhrJv3T7iGg6ZOgFI6cu5uPJb71WrA-avDzDPTviiTMVyYJa3Z_WSvZQjlNzC0DHZ5RdkkPOG53P3pw49WynjC80k1sv5k=w1920-h1080"></object>
   <object data="https://lh3.googleusercontent.com/pw/AP1GczNiQHoXokcgFh-wa3x8Q8r9xJ8RX5x-CCZlbZz5Sm7nma2t7RFlhSb6nCCwqRCJsG02G-TJRixe1JcBLPCtmKqNRnLYLpyACgANEf2l6d4nYV4gfZ8=w1920-h1080"></object>
 </div>
-</div>
-</div>
+
+
+
+{% assign pi_page = site.baseurl | append: "/team/hsin-yu_ko" %}
+{% assign pi = site.data.pi.about | first %}
+{% include member.html person=pi link=pi_page %}
 
 <div class="team-grid" markdown="0">
 {% assign levels = "3,2,1" | split: "," %}
