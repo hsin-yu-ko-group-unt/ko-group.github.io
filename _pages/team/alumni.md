@@ -5,7 +5,7 @@ description: "Former members of the Ko Research Group."
 permalink: /team/alumni
 ---
 
-### KRG Alumni
+### Alumni
 
 {% for member in site.data.team_members %}
   {% if member.level == -1 %}
