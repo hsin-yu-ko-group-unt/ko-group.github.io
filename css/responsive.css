@@ -56,12 +56,6 @@ h6, .h6 { font-size: 0.85em; }
 /* Photo gallery: a row of photos that fills the width and scrolls sideways */
 /* The shadow extends the black background to both edges of the window without adding width */
 .gallery-band { margin: -1rem 0 2rem; padding: 1.25rem 0; background: #000; box-shadow: 0 0 0 100vmax #000; -webkit-clip-path: inset(0 -100vmax); clip-path: inset(0 -100vmax); }
-.gallery-head { display: flex; align-items: baseline; justify-content: space-between; }
-.gallery-band h3 { margin-top: 0; }
-.gallery-toggle { padding: 0.1rem 0.75rem; border: 1px solid #888; border-radius: 1rem; background: none; color: #ddd; font-size: 0.8em; }
-.gallery-toggle[hidden] { display: none; }
-.gallery-toggle:hover, .gallery-toggle:focus { border-color: #fff; color: #fff; }
-.gallery-band h3 a, .gallery-band h3 a:hover { color: #fff; }
 .gallery { position: relative; }
 .gallery-strip { position: relative; display: flex; gap: 0.5rem; overflow-x: auto; overflow-anchor: none; scrollbar-width: thin; scrollbar-color: #888 #000; }
 .looping .gallery-strip { scrollbar-width: none; }
@@ -73,6 +67,7 @@ h6, .h6 { font-size: 0.85em; }
 .gallery button:hover, .gallery button:focus { background: rgba(0, 0, 0, 0.85); }
 .gallery-prev { left: 0.5rem; }
 .gallery-next { right: 0.5rem; }
+.gallery .gallery-toggle { top: auto; right: 0.5rem; bottom: 0.5rem; width: auto; height: auto; padding: 0.3rem 0.75rem; border-radius: 1rem; font-size: 0.8rem; }
 
 /* People */
 .member { display: flex; gap: 1.5rem; align-items: flex-start; margin-bottom: 1.25rem; }

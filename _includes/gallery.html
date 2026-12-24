@@ -3,26 +3,21 @@
   slowly in a loop. data-seconds: how long one photo takes to scroll out.
 {% endcomment %}
 {% assign gallery = site.data.gallery %}
-{% comment %} Google's title is "Album name · date range"; show only the name. {% endcomment %}
-{% assign gallery_name = gallery.title | split: " · " | first %}
 <div class="gallery-band" markdown="0">
-<div class="gallery-head">
-<h3><a href="{{ gallery.url }}" target="_blank" rel="noopener">{{ gallery_name | escape }}</a></h3>
-<button type="button" class="gallery-toggle" hidden>Pause</button>
-</div>
 <div class="gallery" data-seconds="7">
 <div class="gallery-strip" tabindex="0" role="region" aria-label="Photo gallery">
 {% for photo in gallery.photos reversed %}<a href="{{ gallery.url }}" target="_blank" rel="noopener"><img src="{{ photo.src }}=h640" width="{{ photo.width }}" height="{{ photo.height }}" alt="Photo of the Ko Research Group" referrerpolicy="no-referrer" loading="lazy"></a>
 {% endfor %}</div>
 <button type="button" class="gallery-prev" aria-label="Previous photos" hidden>&#8249;</button>
 <button type="button" class="gallery-next" aria-label="Next photos" hidden>&#8250;</button>
+<button type="button" class="gallery-toggle" hidden>Pause</button>
 </div>
 </div>
 <script>
   (function () {
     var box = document.querySelector('.gallery'), strip = box.querySelector('.gallery-strip');
     var prev = box.querySelector('.gallery-prev'), next = box.querySelector('.gallery-next');
-    var toggle = document.querySelector('.gallery-toggle');
+    var toggle = box.querySelector('.gallery-toggle');
     var photos = Array.prototype.slice.call(strip.children);
 
     // Random order on every visit
@@ -36,7 +31,7 @@
     if (strip.scrollWidth < strip.clientWidth * 2.5) return;
 
     var calm = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
-    var stopped = calm, hover = false, holdUntil = 0, position = null, last = 0, idle;
+    var stopped = false, hover = false, holdUntil = 0, position = null, last = 0, idle;
 
     function step(index) { return strip.children[index + 1].offsetLeft - strip.children[index].offsetLeft; }
     function jump(left) { strip.scrollTo({ left: left, behavior: 'instant' }); }
@@ -68,7 +63,7 @@
     function frame(now) {
       var elapsed = Math.min(now - last, 100);
       last = now;
-      if (stopped || hover || now < holdUntil || box.querySelector(':focus-visible')) {
+      if (stopped || hover || now < holdUntil || strip.matches(':focus-visible') || strip.querySelector(':focus-visible')) {
         position = null;
       } else {
         if (position === null || Math.abs(position - strip.scrollLeft) > 3) position = strip.scrollLeft;
@@ -93,8 +88,8 @@
     toggle.onclick = function () { stopped = !stopped; label(); };
 
     // Wait while a visitor looks at, swipes or tabs through the photos
-    box.addEventListener('pointerenter', function (event) { hover = event.pointerType === 'mouse'; });
-    box.addEventListener('pointerleave', function () { hover = false; });
+    strip.addEventListener('pointerenter', function (event) { hover = event.pointerType === 'mouse'; });
+    strip.addEventListener('pointerleave', function () { hover = false; });
     ['touchstart', 'touchmove', 'touchend'].forEach(function (name) {
       strip.addEventListener(name, function () { hold(2500); }, { passive: true });
     });
