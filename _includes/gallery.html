@@ -2,13 +2,15 @@
 {% assign gallery = site.data.gallery %}
 {% comment %} Google's title is "Album name · date range"; show only the name. {% endcomment %}
 {% assign gallery_name = gallery.title | split: " · " | first %}
-<h3 markdown="0"><a href="{{ gallery.url }}" target="_blank" rel="noopener">{{ gallery_name | escape }}</a></h3>
+<div class="gallery-band" markdown="0">
+<h3><a href="{{ gallery.url }}" target="_blank" rel="noopener">{{ gallery_name | escape }}</a></h3>
 <div class="gallery" markdown="0">
 <div class="gallery-strip" tabindex="0" role="region" aria-label="Photo gallery">
 {% for photo in gallery.photos reversed %}<a href="{{ gallery.url }}" target="_blank" rel="noopener"><img src="{{ photo.src }}=h640" width="{{ photo.width }}" height="{{ photo.height }}" alt="Group photo {{ forloop.index }} of {{ forloop.length }}" referrerpolicy="no-referrer"{% if forloop.index > 4 %} loading="lazy"{% endif %}></a>
 {% endfor %}</div>
 <button type="button" class="gallery-prev" aria-label="Previous photos" hidden>&#8249;</button>
 <button type="button" class="gallery-next" aria-label="Next photos" hidden>&#8250;</button>
+</div>
 </div>
 <script>
   (function () {

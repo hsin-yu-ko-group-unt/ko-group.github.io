@@ -13,6 +13,8 @@ permalink: /team/
 
 
 
+<h3>Team Members</h3>
+
 {% assign pi_page = site.baseurl | append: "/team/hsin-yu_ko" %}
 {% assign pi = site.data.pi.about | first %}
 {% include member.html person=pi link=pi_page %}
