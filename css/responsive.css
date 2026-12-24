@@ -81,6 +81,12 @@ h6, .h6 { font-size: 0.85em; }
 .news-photo { flex: 0 1 18rem; }
 .news-photo img { display: block; width: 100%; height: auto; margin: 0; }
 
+/* Footer: at the bottom of the window even on short pages, with the copyright line last */
+body { display: flex; flex-direction: column; min-height: 100vh; }
+body > .container-fluid { width: 100%; flex: 1 0 auto; }
+#footer { margin-bottom: 0; }
+.copyright { margin: 1rem 0 0; text-align: center; }
+
 /* Visitors who ask for less motion */
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; scroll-behavior: auto !important; }
