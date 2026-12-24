@@ -47,7 +47,7 @@ h6, .h6 { font-size: 0.85em; }
 #homeid .paper-card img, #gridid .paper-card img { margin: 16px 22px 6px 0; border-radius: 10%; box-shadow: 2px 2px 5px #888888; }
 
 /* Group members in author lists */
-.group-member { text-decoration: underline; text-underline-offset: 0.15em; }
+.group-member { font-weight: 700; color: #00853e; }
 
 /* Photo gallery: a row of photos that fills the width and scrolls sideways */
 .gallery { position: relative; margin-bottom: 1.5rem; }

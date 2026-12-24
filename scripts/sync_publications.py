@@ -108,7 +108,7 @@ def format_author(creator):
     name = f"{initials} {last}".strip()
     name = AUTHOR_FIXES.get(name, name)
     if last == "Ko" and initials.startswith("HY"):
-        return f"<strong>{clean(name)}</strong>"
+        return f'<strong class="group-member">{clean(name)}</strong>'
     if name_key(first, last) in MEMBERS:
         return f'<span class="group-member">{clean(name)}</span>'
     return clean(name)
@@ -209,7 +209,7 @@ def main():
 
     titles = {}
     for paper in papers:
-        if "<strong>" not in paper["authors"]:
+        if "<strong" not in paper["authors"]:
             warnings.append(f"{paper['title']}: HY Ko is not among the authors")
         key = re.sub(r"\W", "", paper["title"].lower())
         if key in titles:

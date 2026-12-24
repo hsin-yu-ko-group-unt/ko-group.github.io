@@ -2,7 +2,7 @@
   {
     "doi": "10.1038/s41929-026-01627-3",
     "title": "Ru/rutile-TiO<sub>2</sub> catalysts with coverage-independent particle size and shape enable isolation of particle density effects in polyolefin hydrogenolysis",
-    "authors": "L Chen, L Kovarik, AR Vannante Valappil, JB Moreira, <span class=\"group-member\">T Shah</span>, MJ Moegling, KJ Seeber, Q Ma, JE Perez-Aguilar, J Hong, AS Hoffman, <strong>HY Ko</strong>, SR Bare, J Szanyi",
+    "authors": "L Chen, L Kovarik, AR Vannante Valappil, JB Moreira, <span class=\"group-member\">T Shah</span>, MJ Moegling, KJ Seeber, Q Ma, JE Perez-Aguilar, J Hong, AS Hoffman, <strong class=\"group-member\">HY Ko</strong>, SR Bare, J Szanyi",
     "year": "2026",
     "date": "2026-11",
     "url": "https://doi.org/10.1038/s41929-026-01627-3",
@@ -12,7 +12,7 @@
   {
     "doi": "10.48550/arxiv.2610.09388",
     "title": "Bottom-Up Prediction of Amorphous Poly(1,3-dioxolane) Microstructures using Ab Initio Reactive Machine-Learning Force Fields",
-    "authors": "<span class=\"group-member\">Y Song</span>, <span class=\"group-member\">BK Gunawardana</span>, <span class=\"group-member\">K Alam</span>, <span class=\"group-member\">T Shah</span>, <span class=\"group-member\">D Ranabhat</span>, <strong>HY Ko</strong>",
+    "authors": "<span class=\"group-member\">Y Song</span>, <span class=\"group-member\">BK Gunawardana</span>, <span class=\"group-member\">K Alam</span>, <span class=\"group-member\">T Shah</span>, <span class=\"group-member\">D Ranabhat</span>, <strong class=\"group-member\">HY Ko</strong>",
     "year": "2026",
     "date": "2026-10",
     "url": "https://doi.org/10.48550/arXiv.2610.09388",
@@ -22,7 +22,7 @@
   {
     "doi": "10.48550/arxiv.2608.21741",
     "title": "First-Principles Atomistic Structure and Dynamics of Polyethylene During High-Pressure Radical Polymerization via Machine Learning Force Fields",
-    "authors": "<span class=\"group-member\">BK Gunawardana</span>, <span class=\"group-member\">T Shah</span>, B Azizova, <span class=\"group-member\">D Ranabhat</span>, <span class=\"group-member\">Y Song</span>, <span class=\"group-member\">A Shastri</span>, <span class=\"group-member\">S Ghose</span>, TE Gartner III, <strong>HY Ko</strong>",
+    "authors": "<span class=\"group-member\">BK Gunawardana</span>, <span class=\"group-member\">T Shah</span>, B Azizova, <span class=\"group-member\">D Ranabhat</span>, <span class=\"group-member\">Y Song</span>, <span class=\"group-member\">A Shastri</span>, <span class=\"group-member\">S Ghose</span>, TE Gartner III, <strong class=\"group-member\">HY Ko</strong>",
     "year": "2026",
     "date": "2026-08",
     "url": "https://doi.org/10.48550/ARXIV.2608.21741",
@@ -32,7 +32,7 @@
   {
     "doi": "10.1021/acs.chemmater.6c00311",
     "title": "Rational Design of Bimetallic 2D Covalent Organic Frameworks for Interlayer Electrocatalytic Urea Production from N<sub>2</sub> and CO<sub>2</sub>",
-    "authors": "S Maiti, K Dhakal, <span class=\"group-member\">Y Song</span>, A Kafle, <span class=\"group-member\">D Ranabhat</span>, L Chen, <strong>HY Ko</strong>, AK Gupta, R Roknuzzaman, G Verma, K Biradha, F D’Souza, T AlShahrani, S Ma",
+    "authors": "S Maiti, K Dhakal, <span class=\"group-member\">Y Song</span>, A Kafle, <span class=\"group-member\">D Ranabhat</span>, L Chen, <strong class=\"group-member\">HY Ko</strong>, AK Gupta, R Roknuzzaman, G Verma, K Biradha, F D’Souza, T AlShahrani, S Ma",
     "year": "2026",
     "date": "2026-05-19",
     "url": "https://doi.org/10.1021/acs.chemmater.6c00311",
@@ -42,7 +42,7 @@
   {
     "doi": "10.48550/arxiv.2510.11945",
     "title": "Orbitally-Resolved Mechanical Properties of Solids from Maximally Localized Wannier Functions",
-    "authors": "ET Ritz, G Khalsa, <strong>HY Ko</strong>, JA Zhang, RA DiStasio Jr, NA Benedek",
+    "authors": "ET Ritz, G Khalsa, <strong class=\"group-member\">HY Ko</strong>, JA Zhang, RA DiStasio Jr, NA Benedek",
     "year": "2025",
     "date": "2025-10",
     "url": "https://doi.org/10.48550/arXiv.2510.11945",
@@ -52,7 +52,7 @@
   {
     "doi": "10.1103/physrevb.110.085127",
     "title": "Unambiguous and robust formulation for Wannier localization",
-    "authors": "K Li, <strong>HY Ko</strong>, RA DiStasio Jr, A Damle",
+    "authors": "K Li, <strong class=\"group-member\">HY Ko</strong>, RA DiStasio Jr, A Damle",
     "year": "2024",
     "date": "2024-08-12",
     "url": "https://doi.org/10.1103/PhysRevB.110.085127",
@@ -62,7 +62,7 @@
   {
     "doi": "10.1002/admi.202400326",
     "title": "Substrate Induced van der Waals Force Effects on the Stability of Violet Phosphorus",
-    "authors": "S Singh, M Ghafariasl, <strong>HY Ko</strong>, S Gamage, RA DiStasio Jr, M Snure, Y Abate",
+    "authors": "S Singh, M Ghafariasl, <strong class=\"group-member\">HY Ko</strong>, S Gamage, RA DiStasio Jr, M Snure, Y Abate",
     "year": "2024",
     "date": "2024",
     "url": "https://doi.org/10.1002/admi.202400326",
@@ -72,7 +72,7 @@
   {
     "doi": "10.1021/acs.jctc.2c00827",
     "title": "High-Throughput Condensed-Phase Hybrid Density Functional Theory for Large-Scale Finite-Gap Systems: The SeA Approach",
-    "authors": "<strong>HY Ko</strong>, MF Calegari Andrade, ZM Sparrow, JA Zhang, RA DiStasio Jr",
+    "authors": "<strong class=\"group-member\">HY Ko</strong>, MF Calegari Andrade, ZM Sparrow, JA Zhang, RA DiStasio Jr",
     "year": "2023",
     "date": "2023-07-11",
     "url": "https://doi.org/10.1021/acs.jctc.2c00827",
@@ -82,7 +82,7 @@
   {
     "doi": "10.1021/jacs.2c05989",
     "title": "Elucidating Cathodic Corrosion Mechanisms with Operando Electrochemical Transmission Electron Microscopy",
-    "authors": "Y Yang, YT Shao, X Lu, Y Yang, <strong>HY Ko</strong>, RA DiStasio Jr, FJ DiSalvo, DA Muller, HD Abruña",
+    "authors": "Y Yang, YT Shao, X Lu, Y Yang, <strong class=\"group-member\">HY Ko</strong>, RA DiStasio Jr, FJ DiSalvo, DA Muller, HD Abruña",
     "year": "2022",
     "date": "2022-08-31",
     "url": "https://doi.org/10.1021/jacs.2c05989",
@@ -92,7 +92,7 @@
   {
     "doi": "10.1021/acs.chemrev.1c00331",
     "title": "Electrocatalysis in Alkaline Media and Alkaline Membrane-Based Energy Technologies",
-    "authors": "Y Yang, CR Peltier, R Zeng, R Schimmenti, Q Li, X Huang, Z Yan, G Potsi, R Selhorst, X Lu, W Xu, M Tader, AV Soudackov, H Zhang, M Krumov, E Murray, P Xu, J Hitt, L Xu, <strong>HY Ko</strong>, BG Ernst, C Bundschu, A Luo, D Markovich, M Hu, C He, H Wang, J Fang, RA DiStasio Jr, LF Kourkoutis, A Singer, KJT Noonan, L Xiao, L Zhuang, BS Pivovar, P Zelenay, E Herrero, JM Feliu, J Suntivich, EP Giannelis, S Hammes-Schiffer, T Arias, M Mavrikakis, TE Mallouk, JD Brock, DA Muller, FJ DiSalvo, GW Coates, HD Abruña",
+    "authors": "Y Yang, CR Peltier, R Zeng, R Schimmenti, Q Li, X Huang, Z Yan, G Potsi, R Selhorst, X Lu, W Xu, M Tader, AV Soudackov, H Zhang, M Krumov, E Murray, P Xu, J Hitt, L Xu, <strong class=\"group-member\">HY Ko</strong>, BG Ernst, C Bundschu, A Luo, D Markovich, M Hu, C He, H Wang, J Fang, RA DiStasio Jr, LF Kourkoutis, A Singer, KJT Noonan, L Xiao, L Zhuang, BS Pivovar, P Zelenay, E Herrero, JM Feliu, J Suntivich, EP Giannelis, S Hammes-Schiffer, T Arias, M Mavrikakis, TE Mallouk, JD Brock, DA Muller, FJ DiSalvo, GW Coates, HD Abruña",
     "year": "2022",
     "date": "2022-03-23",
     "url": "https://doi.org/10.1021/acs.chemrev.1c00331",
@@ -102,7 +102,7 @@
   {
     "doi": "10.1021/acs.jctc.0c01194",
     "title": "Enabling Large-Scale Condensed-Phase Hybrid Density Functional Theory-Based Ab Initio Molecular Dynamics II: Extensions to the Isobaric–Isoenthalpic and Isobaric–Isothermal Ensembles",
-    "authors": "<strong>HY Ko</strong>, B Santra, RA DiStasio Jr",
+    "authors": "<strong class=\"group-member\">HY Ko</strong>, B Santra, RA DiStasio Jr",
     "year": "2021",
     "date": "2021-12-14",
     "url": "https://doi.org/10.1021/acs.jctc.0c01194",
@@ -112,7 +112,7 @@
   {
     "doi": "10.1039/d0sc05789d",
     "title": "Expeditious synthesis of aromatic-free piperidinium-functionalized polyethylene as alkaline anion exchange membranes",
-    "authors": "W You, JM Ganley, BG Ernst, CR Peltier, <strong>HY Ko</strong>, RA DiStasio Jr, RR Knowles, GW Coates",
+    "authors": "W You, JM Ganley, BG Ernst, CR Peltier, <strong class=\"group-member\">HY Ko</strong>, RA DiStasio Jr, RR Knowles, GW Coates",
     "year": "2021",
     "date": "2021-03-25",
     "url": "https://doi.org/10.1039/D0SC05789D",
@@ -122,7 +122,7 @@
   {
     "doi": "10.1021/acs.jpclett.0c02547",
     "title": "Hydrogen Dynamics in Supercritical Water Probed by Neutron Scattering and Computer Simulations",
-    "authors": "C Andreani, G Romanelli, A Parmentier, R Senesi, AI Kolesnikov, <strong>HY Ko</strong>, MF Calegari Andrade, R Car",
+    "authors": "C Andreani, G Romanelli, A Parmentier, R Senesi, AI Kolesnikov, <strong class=\"group-member\">HY Ko</strong>, MF Calegari Andrade, R Car",
     "year": "2020",
     "date": "2020-11-05",
     "url": "https://doi.org/10.1021/acs.jpclett.0c02547",
@@ -132,7 +132,7 @@
   {
     "doi": "10.1021/acs.jctc.9b01167",
     "title": "Enabling Large-Scale Condensed-Phase Hybrid Density Functional Theory Based Ab Initio Molecular Dynamics. 1. Theory, Algorithm, and Performance",
-    "authors": "<strong>HY Ko</strong>, J Jia, B Santra, X Wu, R Car, RA DiStasio Jr",
+    "authors": "<strong class=\"group-member\">HY Ko</strong>, J Jia, B Santra, X Wu, R Car, RA DiStasio Jr",
     "year": "2020",
     "date": "2020-06-09",
     "url": "https://doi.org/10.1021/acs.jctc.9b01167",
@@ -142,7 +142,7 @@
   {
     "doi": "10.1039/c9sc05116c",
     "title": "Free energy of proton transfer at the water–TiO<sub>2</sub> interface from ab initio deep potential molecular dynamics",
-    "authors": "MF Calegari Andrade, <strong>HY Ko</strong>, L Zhang, R Car, A Selloni",
+    "authors": "MF Calegari Andrade, <strong class=\"group-member\">HY Ko</strong>, L Zhang, R Car, A Selloni",
     "year": "2020",
     "date": "2020-03-05",
     "url": "https://doi.org/10.1039/C9SC05116C",
@@ -152,7 +152,7 @@
   {
     "doi": "10.1103/physrevmaterials.4.034401",
     "title": "Probing ferroelectricity by x-ray absorption spectroscopy in molecular crystals",
-    "authors": "F Tang, X Jiang, <strong>HY Ko</strong>, J Xu, M Topsakal, G Hao, AT N'Diaye, PA Dowben, D Lu, X Xu, X Wu",
+    "authors": "F Tang, X Jiang, <strong class=\"group-member\">HY Ko</strong>, J Xu, M Topsakal, G Hao, AT N'Diaye, PA Dowben, D Lu, X Xu, X Wu",
     "year": "2020",
     "date": "2020-03-02",
     "url": "https://doi.org/10.1103/PhysRevMaterials.4.034401",
@@ -162,7 +162,7 @@
   {
     "doi": "10.1021/acsami.9b22065",
     "title": "Competitive Adsorption as a Route to Area-Selective Deposition",
-    "authors": "T Suh, Y Yang, P Zhao, KU Lao, <strong>HY Ko</strong>, J Wong, RA DiStasio Jr, JR Engstrom",
+    "authors": "T Suh, Y Yang, P Zhao, KU Lao, <strong class=\"group-member\">HY Ko</strong>, J Wong, RA DiStasio Jr, JR Engstrom",
     "year": "2020",
     "date": "2020-02-11",
     "url": "https://doi.org/10.1021/acsami.9b22065",
@@ -172,7 +172,7 @@
   {
     "doi": "10.1080/00268976.2019.1652366",
     "title": "Isotope effects in liquid water via deep potential molecular dynamics",
-    "authors": "<strong>HY Ko</strong>, L Zhang, B Santra, H Wang, W E, RA DiStasio Jr, R Car",
+    "authors": "<strong class=\"group-member\">HY Ko</strong>, L Zhang, B Santra, H Wang, W E, RA DiStasio Jr, R Car",
     "year": "2019",
     "date": "2019-11-17",
     "url": "https://doi.org/10.1080/00268976.2019.1652366",
@@ -182,7 +182,7 @@
   {
     "doi": "10.1126/sciadv.aau3338",
     "title": "Reliable and practical computational description of molecular crystal polymorphs",
-    "authors": "J Hoja, <strong>HY Ko</strong>, MA Neumann, R Car, RA DiStasio Jr, A Tkatchenko",
+    "authors": "J Hoja, <strong class=\"group-member\">HY Ko</strong>, MA Neumann, R Car, RA DiStasio Jr, A Tkatchenko",
     "year": "2019",
     "date": "2019-01-01",
     "url": "https://doi.org/10.1126/sciadv.aau3338",
@@ -192,7 +192,7 @@
   {
     "doi": "",
     "title": "First-Principles Study on the Structural and Thermal Properties of Molecular Crystals and Liquids",
-    "authors": "<strong>HY Ko</strong>",
+    "authors": "<strong class=\"group-member\">HY Ko</strong>",
     "year": "2019",
     "date": "2019",
     "url": "https://search.proquest.com/docview/2217096949/abstract/6D6EADEDAE164252PQ/1",
@@ -202,7 +202,7 @@
   {
     "doi": "10.1039/c8nr06217j",
     "title": "Root-growth of boron nitride nanotubes: experiments and ab initio simulations",
-    "authors": "B Santra, <strong>HY Ko</strong>, YW Yeh, F Martelli, I Kaganovich, Y Raitses, R Car",
+    "authors": "B Santra, <strong class=\"group-member\">HY Ko</strong>, YW Yeh, F Martelli, I Kaganovich, Y Raitses, R Car",
     "year": "2018",
     "date": "2018-12-06",
     "url": "https://doi.org/10.1039/C8NR06217J",
@@ -212,7 +212,7 @@
   {
     "doi": "10.1021/acs.jpclett.8b03103",
     "title": "Structure, Polarization, and Sum Frequency Generation Spectrum of Interfacial Water on Anatase TiO<sub>2</sub>",
-    "authors": "MF Calegari Andrade, <strong>HY Ko</strong>, R Car, A Selloni",
+    "authors": "MF Calegari Andrade, <strong class=\"group-member\">HY Ko</strong>, R Car, A Selloni",
     "year": "2018",
     "date": "2018-11-02",
     "url": "https://doi.org/10.1021/acs.jpclett.8b03103",
@@ -222,7 +222,7 @@
   {
     "doi": "10.1103/physrevmaterials.2.055603",
     "title": "Thermal expansion in dispersion-bound molecular crystals",
-    "authors": "<strong>HY Ko</strong>, RA DiStasio Jr, B Santra, R Car",
+    "authors": "<strong class=\"group-member\">HY Ko</strong>, RA DiStasio Jr, B Santra, R Car",
     "year": "2018",
     "date": "2018-05-18",
     "url": "https://doi.org/10.1103/PhysRevMaterials.2.055603",
@@ -232,7 +232,7 @@
   {
     "doi": "10.1063/1.5023611",
     "title": "Structural, Electronic, and Dynamical Properties of Liquid Water by Ab Initio Molecular Dynamics Based on SCAN Functional within the Canonical Ensemble",
-    "authors": "L Zheng, M Chen, Z Sun, <strong>HY Ko</strong>, B Santra, P Dhuvad, X Wu",
+    "authors": "L Zheng, M Chen, Z Sun, <strong class=\"group-member\">HY Ko</strong>, B Santra, P Dhuvad, X Wu",
     "year": "2018",
     "date": "2018-04-27",
     "url": "https://doi.org/10.1063/1.5023611",
@@ -242,7 +242,7 @@
   {
     "doi": "10.1038/s41557-018-0010-2",
     "title": "Hydroxide diffuses slower than hydronium in water because its solvated structure inhibits correlated proton transfer",
-    "authors": "M Chen, L Zheng, B Santra, <strong>HY Ko</strong>, RA DiStasio Jr, ML Klein, R Car, X Wu",
+    "authors": "M Chen, L Zheng, B Santra, <strong class=\"group-member\">HY Ko</strong>, RA DiStasio Jr, ML Klein, R Car, X Wu",
     "year": "2018",
     "date": "2018-03-12",
     "url": "https://doi.org/10.1038/s41557-018-0010-2",
@@ -252,7 +252,7 @@
   {
     "doi": "10.1103/physrevb.97.064105",
     "title": "Local-order metric for condensed-phase environments",
-    "authors": "F Martelli, <strong>HY Ko</strong>, EC Oğuz, R Car",
+    "authors": "F Martelli, <strong class=\"group-member\">HY Ko</strong>, EC Oğuz, R Car",
     "year": "2018",
     "date": "2018-02-12",
     "url": "https://doi.org/10.1103/PhysRevB.97.064105",
@@ -262,7 +262,7 @@
   {
     "doi": "10.1007/s11467-017-0704-8",
     "title": "Structural properties of water confined by phospholipid membranes",
-    "authors": "F Martelli, <strong>HY Ko</strong>, CC Borallo, G Franzese",
+    "authors": "F Martelli, <strong class=\"group-member\">HY Ko</strong>, CC Borallo, G Franzese",
     "year": "2018",
     "date": "2018-02-01",
     "url": "https://doi.org/10.1007/s11467-017-0704-8",
@@ -272,7 +272,7 @@
   {
     "doi": "10.1073/pnas.1712499114",
     "title": "Ab Initio Theory and Modeling of Water",
-    "authors": "M Chen, <strong>HY Ko</strong>, RC Remsing, MF Calegari Andrade, B Santra, Z Sun, A Selloni, R Car, ML Klein, JP Perdew, X Wu",
+    "authors": "M Chen, <strong class=\"group-member\">HY Ko</strong>, RC Remsing, MF Calegari Andrade, B Santra, Z Sun, A Selloni, R Car, ML Klein, JP Perdew, X Wu",
     "year": "2017",
     "date": "2017-09-25",
     "url": "https://doi.org/10.1073/pnas.1712499114",
@@ -282,7 +282,7 @@
   {
     "doi": "10.1088/1361-648x/aa8f79",
     "title": "Advanced capabilities for materials modelling with Quantum ESPRESSO",
-    "authors": "P Giannozzi, O Andreussi, T Brumme, O Bunau, MB Nardelli, M Calandra, R Car, C Cavazzoni, D Ceresoli, M Cococcioni, N Colonna, I Carnimeo, AD Corso, S de Gironcoli, P Delugas, RA DiStasio Jr, A Ferretti, A Floris, G Fratesi, G Fugallo, R Gebauer, U Gerstmann, F Giustino, T Gorni, J Jia, M Kawamura, <strong>HY Ko</strong>, A Kokalj, E Küçükbenli, M Lazzeri, M Marsili, N Marzari, F Mauri, NL Nguyen, HV Nguyen, A Otero-de-la-Roza, L Paulatto, S Poncé, D Rocca, R Sabatini, B Santra, M Schlipf, AP Seitsonen, A Smogunov, I Timrov, T Thonhauser, P Umari, N Vast, X Wu, S Baroni",
+    "authors": "P Giannozzi, O Andreussi, T Brumme, O Bunau, MB Nardelli, M Calandra, R Car, C Cavazzoni, D Ceresoli, M Cococcioni, N Colonna, I Carnimeo, AD Corso, S de Gironcoli, P Delugas, RA DiStasio Jr, A Ferretti, A Floris, G Fratesi, G Fugallo, R Gebauer, U Gerstmann, F Giustino, T Gorni, J Jia, M Kawamura, <strong class=\"group-member\">HY Ko</strong>, A Kokalj, E Küçükbenli, M Lazzeri, M Marsili, N Marzari, F Mauri, NL Nguyen, HV Nguyen, A Otero-de-la-Roza, L Paulatto, S Poncé, D Rocca, R Sabatini, B Santra, M Schlipf, AP Seitsonen, A Smogunov, I Timrov, T Thonhauser, P Umari, N Vast, X Wu, S Baroni",
     "year": "2017",
     "date": "2017",
     "url": "https://doi.org/10.1088/1361-648X/aa8f79",
@@ -292,7 +292,7 @@
   {
     "doi": "10.1107/s2052520616007447",
     "title": "Report on the sixth blind test of organic crystal structure prediction methods",
-    "authors": "AM Reilly, RI Cooper, CS Adjiman, S Bhattacharya, AD Boese, JG Brandenburg, PJ Bygrave, R Bylsma, JE Campbell, R Car, DH Case, R Chadha, JC Cole, K Cosburn, HM Cuppen, F Curtis, GM Day, RA DiStasio Jr, A Dzyabchenko, BP van Eijck, DM Elking, JA van den Ende, JC Facelli, MB Ferraro, L Fusti-Molnar, CA Gatsiou, TS Gee, R de Gelder, LM Ghiringhelli, H Goto, S Grimme, R Guo, DWM Hofmann, J Hoja, RK Hylton, L Iuzzolino, W Jankiewicz, DT de Jong, J Kendrick, NJJ de Klerk, <strong>HY Ko</strong>, LN Kuleshova, X Li, S Lohani, FJJ Leusen, AM Lund, J Lv, Y Ma, N Marom, AE Masunov, P McCabe, DP McMahon, H Meekes, MP Metz, AJ Misquitta, S Mohamed, B Monserrat, RJ Needs, MA Neumann, J Nyman, S Obata, H Oberhofer, AR Oganov, AM Orendt, GI Pagola, CC Pantelides, CJ Pickard, R Podeszwa, LS Price, SL Price, A Pulido, MG Read, K Reuter, E Schneider, C Schober, GP Shields, P Singh, IJ Sugden, K Szalewicz, CR Taylor, A Tkatchenko, ME Tuckerman, F Vacarro, M Vasileiadis, A Vazquez-Mayagoitia, L Vogt, Y Wang, RE Watson, GA de Wijs, J Yang, Q Zhu, CR Groom",
+    "authors": "AM Reilly, RI Cooper, CS Adjiman, S Bhattacharya, AD Boese, JG Brandenburg, PJ Bygrave, R Bylsma, JE Campbell, R Car, DH Case, R Chadha, JC Cole, K Cosburn, HM Cuppen, F Curtis, GM Day, RA DiStasio Jr, A Dzyabchenko, BP van Eijck, DM Elking, JA van den Ende, JC Facelli, MB Ferraro, L Fusti-Molnar, CA Gatsiou, TS Gee, R de Gelder, LM Ghiringhelli, H Goto, S Grimme, R Guo, DWM Hofmann, J Hoja, RK Hylton, L Iuzzolino, W Jankiewicz, DT de Jong, J Kendrick, NJJ de Klerk, <strong class=\"group-member\">HY Ko</strong>, LN Kuleshova, X Li, S Lohani, FJJ Leusen, AM Lund, J Lv, Y Ma, N Marom, AE Masunov, P McCabe, DP McMahon, H Meekes, MP Metz, AJ Misquitta, S Mohamed, B Monserrat, RJ Needs, MA Neumann, J Nyman, S Obata, H Oberhofer, AR Oganov, AM Orendt, GI Pagola, CC Pantelides, CJ Pickard, R Podeszwa, LS Price, SL Price, A Pulido, MG Read, K Reuter, E Schneider, C Schober, GP Shields, P Singh, IJ Sugden, K Szalewicz, CR Taylor, A Tkatchenko, ME Tuckerman, F Vacarro, M Vasileiadis, A Vazquez-Mayagoitia, L Vogt, Y Wang, RE Watson, GA de Wijs, J Yang, Q Zhu, CR Groom",
     "year": "2016",
     "date": "2016-08-01",
     "url": "https://doi.org/10.1107/S2052520616007447",
@@ -302,7 +302,7 @@
   {
     "doi": "10.1021/jp410619d",
     "title": "Molecular Split-Ring Resonators Based on Metal String Complexes",
-    "authors": "Y Shen, <strong>HY Ko</strong>, Q Ai, SM Peng, BY Jin",
+    "authors": "Y Shen, <strong class=\"group-member\">HY Ko</strong>, Q Ai, SM Peng, BY Jin",
     "year": "2014",
     "date": "2014-02-20",
     "url": "https://doi.org/10.1021/jp410619d",
