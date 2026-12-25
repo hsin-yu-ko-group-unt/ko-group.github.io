@@ -5,6 +5,14 @@
 $brand-primary: #00853e;
 $link-hover-color: #005c2b;
 
+// Menu bar: white text on blue
+$navbar-default-bg: #4051b5;
+$navbar-default-link-color: #fff;
+$navbar-default-link-hover-color: #fff;
+$navbar-default-toggle-hover-bg: darken($navbar-default-bg, 8%);
+$navbar-default-toggle-icon-bar-bg: #fff;
+$navbar-default-toggle-border-color: #fff;
+
 @import "bootstrap";
 
 img { margin-bottom: 24px; 
@@ -26,6 +34,10 @@ figcaption {
 
 
 /* Top navigation bar */
+/* Not $navbar-default-border, which also colors the outline of cards */
+.navbar-default, .navbar-default .navbar-collapse { border-color: $navbar-default-bg; }
+.navbar-default .navbar-nav > li > a:hover,
+.navbar-default .navbar-nav > li > a:focus { text-decoration: underline; text-underline-offset: 0.3em; }
 
 
 p.byline {
