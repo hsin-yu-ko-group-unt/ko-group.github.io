@@ -61,7 +61,7 @@ h6, .h6 { font-size: 0.85em; }
 .looping .gallery-strip { scrollbar-width: none; }
 .looping .gallery-strip::-webkit-scrollbar { display: none; }
 .gallery-strip a { flex: none; }
-#gridid .gallery-strip img { display: block; height: 12.6rem; height: clamp(8.4rem, 16.8vw, 14rem); width: auto; max-width: none; margin: 0; border-radius: 6px; box-shadow: none; background: #222; }
+#gridid .gallery-strip img { display: block; height: 8.82rem; height: clamp(5.88rem, 11.76vw, 9.8rem); width: auto; max-width: none; margin: 0; border-radius: 6px; box-shadow: none; background: #222; }
 
 /* People */
 .member { display: flex; gap: 1.5rem; align-items: flex-start; margin-bottom: 1.25rem; }
