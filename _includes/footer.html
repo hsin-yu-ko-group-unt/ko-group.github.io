@@ -29,7 +29,14 @@
 
   </div>
   </div>
-  <p class="copyright">&copy; 2023-{{ 'now' | date: "%Y" }} Ko Research Group</p>
+  <p class="copyright">&copy; 2023-<span id="copyright-year">{{ 'now' | date: "%Y" }}</span> Ko Research Group</p>
+  <script>
+    // Keeps the year current between site builds
+    (function () {
+      var year = document.getElementById('copyright-year'), now = new Date().getFullYear();
+      if (now > Number(year.textContent)) year.textContent = now;
+    })();
+  </script>
   </div>
 
 </div>
